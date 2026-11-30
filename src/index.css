@@ -249,7 +249,17 @@ textarea:focus {
     transform: translateY(-2px);
     background: rgb(235, 23, 23);
     color: white !important;
-    font-weight: 800;
+}
+
+/* Get Started button */
+
+.get-started-button {
+    background: #ffffff;
+    color: #174D38 !important;
+}
+.get-started-button:hover {
+    background: #C8E6D2;
+    color: #174D38 !important;
 }
 
 .welcome-user {

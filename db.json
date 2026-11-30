@@ -128,65 +128,62 @@
     },
     {
       "id": "3",
-      "title": "HP Laptop",
-      "brand": "HP",
-      "price": 45000,
+      "title": "Lenovo LOQ 15IRX10",
+      "brand": "Lenovo",
+      "price": "1,10,000",
       "category": "Laptops",
-      "description": "HP laptop with 8GB RAM",
+      "description": "Gaming Laptop",
       "stock": 5,
-      "image": "",
+      "image": "https://p4-ofp.static.pub//fes/cms/2025/08/07/l495qfn7emkrcj5m3vjttkv4yc5cu8463244.png?width=584&height=584",
       "colors": [
         {
           "name": "Natural Silver",
           "hex": "#C0C0C0"
-        },
-        {
-          "name": "Jet Black",
-          "hex": "#252525"
         }
       ],
       "storageOptions": [
         {
           "value": "256GB SSD",
-          "price": null,
-          "stock": null
+          "price": "1,30,999",
+          "stock": 5
         },
         {
           "value": "512GB SSD",
-          "price": null,
-          "stock": null
+          "price": "1,85,950",
+          "stock": 2
         },
         {
           "value": "1TB SSD",
-          "price": null,
-          "stock": null
+          "price": "2,12,899",
+          "stock": 10
         }
       ],
       "specifications": {
-        "Model": "HP 15 Series",
-        "Display": "15.6-inch Full HD",
-        "Processor": "Configuration Dependent",
-        "RAM": "8GB",
-        "Graphics": "Integrated Intel Graphics",
+        "Model": "Lenovo LOQ 15IRX10",
+        "Display": "15.6-inch FHD 144hz",
+        "Processor": "Intel Core i7-14700HX",
+        "RAM": "16GB",
+        "Graphics": "NVIDIA RTX 5060",
         "Operating System": "Windows 11",
-        "Connectivity": "Wi-Fi, Bluetooth"
+        "Connectivity": "Wi-Fi, Bluetooth,HDMI,C-Type"
       },
       "images": [
-        "",
-        "",
-        "",
-        ""
+        "https://p4-ofp.static.pub//fes/cms/2025/08/07/l495qfn7emkrcj5m3vjttkv4yc5cu8463244.png?width=584&height=584",
+        "https://imgs.search.brave.com/9Peb81lDYaYoL2isF_VbREAT1k_XRmK2DIAEZoZW61M/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly93d3cu/cGFpaW50ZXJuYXRp/b25hbC5pbi9fbmV4/dC9pbWFnZT91cmw9/aHR0cHM6Ly9iYWNr/ZW5kLnBhaWludGVy/bmF0aW9uYWwuaW4v/bWVkaWEvaW1hZ2Vz/L2JiX09PcExyT3Mu/d2VicCZ3PTM4NDAm/cT03NQ",
+        "https://p4-ofp.static.pub//fes/cms/2025/08/07/pkhd2pnwvluoh7eohrhc5i9zlhbucz221631.jpg?width=584&height=584",
+        "https://p4-ofp.static.pub//fes/cms/2025/08/07/42i290pphcr4xxf638pxutkjji39n2333320.jpg?width=584&height=584",
+        "https://p1-ofp.static.pub//fes/cms/2025/08/07/h4554hm29c7l9tn7o63yhpxtq4ltm6787941.jpg?width=584&height=584"
       ]
     },
     {
       "id": "4",
-      "title": "Sony Headphones",
+      "title": "Sony 1000X THE COLLEXION",
       "brand": "Sony",
-      "price": 2500,
+      "price": 69990,
       "category": "Accessories",
-      "description": "Wireless headphones",
-      "stock": 0,
-      "image": "https://sony.scene7.com/is/image/sonyglobalsolutions/00-7?$large360ViewerImage$=",
+      "description": "Wireless Noise Cancelling Headphones",
+      "stock": 3,
+      "image": "https://sony.scene7.com/is/image/sonyglobalsolutions/Product-Intro-Plate-6-2?$productIntroPlatemobile$&fmt=png-alpha",
       "colors": [
         {
           "name": "Black",
@@ -198,8 +195,8 @@
         }
       ],
       "specifications": {
-        "Model": "WH-CH520",
-        "Type": "Wireless On-Ear Headphones",
+        "Model": "1000X",
+        "Type": "Wireless Noise Cancelling Headphones",
         "Driver": "30mm",
         "Bluetooth": "5.2",
         "Battery Life": "Up to 50 Hours",
@@ -207,82 +204,90 @@
         "Microphone": "Built-in"
       },
       "images": [
-        "https://sony.scene7.com/is/image/sonyglobalsolutions/00-7?$large360ViewerImage$=",
-        "",
-        "",
-        ""
+        "https://sony.scene7.com/is/image/sonyglobalsolutions/Product-Intro-Plate-6-2?$productIntroPlatemobile$&fmt=png-alpha",
+        "https://sony.scene7.com/is/image/sonyglobalsolutions/Product-Intro-Plate-4-2?$productIntroPlatemobile$&fmt=png-alpha",
+        "https://sony.scene7.com/is/image/sonyglobalsolutions/Product-Intro-Plate-5-2?$productIntroPlatemobile$&fmt=png-alpha",
+        "https://imgs.search.brave.com/9R422qrMmSpMczIk9wbFOTIjiF-4nigy7CDeAeS1Q7I/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly93d3cu/amJoaWZpLmNvbS5h/dS9jZG4vc2hvcC9m/aWxlcy84OTY5MDMt/UHJvZHVjdC0wLUkt/NjM5MTQzMzUwODEw/NDg5ODM2LmpwZz92/PTE3NzkyMzkyMjYm/d2lkdGg9NDgw",
+        "https://sony.scene7.com/is/image/sonyglobalsolutions/Product-Intro-Plate-8-1?$productIntroPlatemobile$&fmt=png-alpha",
+        "https://sony.scene7.com/is/image/sonyglobalsolutions/Product-Intro-Plate-16?$productIntroPlatemobile$",
+        "https://sony.scene7.com/is/image/sonyglobalsolutions/Product-Intro-plate-mobile-17?$productIntroPlatemobile$"
       ]
     },
     {
       "id": "11",
-      "title": "Wireless Headphones",
+      "title": "JBL LIVE 770NC",
       "brand": "JBL",
-      "price": 2499,
+      "price": 8999,
       "category": "Accessories",
-      "description": "Premium wireless headphones with clear sound.",
+      "description": "JBL Live 770NC headphones deliver powerful JBL Signature Sound in a comfortable over-ear headband style, featuring True Adaptive Noise Cancelling with Smart Ambient technology, hands-free access to your preferred digital assistant, and up to 65 hours of playtime with speed charge.",
       "stock": 15,
-      "image": "https://in.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw838c5c35/2.JBL_Tune_770NC_Product%20Image_Front_Black.png?sh=535&sw=535",
+      "image": "https://in.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwd071055c/01.JBL_Live_770NC_Product%20Image_Hero_Blue.png?sw=453&sh=453",
       "colors": [
         {
           "name": "Black",
           "hex": "#202020"
         },
         {
-          "name": "White",
-          "hex": "#F2F2F2"
+          "name": "Blue",
+          "hex": "#4169E1"
         }
       ],
       "specifications": {
-        "Model": "JBL Tune 770NC",
+        "Model": "JBL LIVE 770NC",
         "Type": "Wireless Over-Ear Headphones",
         "Driver": "40mm",
         "Bluetooth": "5.3",
         "Noise Cancellation": "Adaptive Noise Cancelling",
-        "Battery Life": "Up to 70 Hours",
+        "Battery Life": "Up to 65 Hours",
         "Charging": "USB-C",
         "Audio": "JBL Pure Bass"
       },
       "images": [
-        "https://in.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw838c5c35/2.JBL_Tune_770NC_Product%20Image_Front_Black.png?sh=535&sw=535",
-        "",
-        "",
-        ""
+        "https://in.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwd071055c/01.JBL_Live_770NC_Product%20Image_Hero_Blue.png?sw=453&sh=453",
+        "https://in.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw66cae2cd/02.JBL_Live_770NC_Product%20Image_Front_Blue.png?sw=453&sh=453",
+        "https://in.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw399b4a36/05.JBL_Live_770NC_Product%20Image_Right_Blue.png?sw=453&sh=453",
+        "https://in.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw46b889f1/JBL_LIVE_770NC_Product%20Image_Detail_Blue.png?sw=453&sh=453",
+        "https://in.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwb02d6180/JBL_Live_770NC_Box_Image_Side_View_Blue_SKU_1605x1605.png?sw=453&sh=453",
+        "https://in.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw59d3af33/JBL_LIVE_770NC_Product%20Image_Accessory_Blue.png?sw=453&sh=453"
       ]
     },
     {
       "id": "12",
-      "title": "Smart Watch",
+      "title": "Galaxy Watch Ultra2",
       "brand": "Samsung",
-      "price": 1999,
+      "price": 64999,
       "category": "Accessories",
       "description": "Stylish smartwatch for everyday use.",
       "stock": 12,
-      "image": "",
+      "image": "https://images.samsung.com/is/image/samsung/p6pim/in/f2607/gallery/in-galaxy-watch-ultra2-l710-sm-l715fzsains-thumb-553717153?$Q90_495_330_F_PNG$",
       "colors": [
         {
-          "name": "Black",
-          "hex": "#252525"
+          "name": "Titanium Gray",
+          "hex": "#565F6B"
         },
         {
-          "name": "Silver",
-          "hex": "#C0C0C0"
+          "name": "Titanium Silver",
+          "hex": "#9BA2B4"
         }
       ],
       "specifications": {
-        "Model": "Galaxy Watch FE 40mm",
-        "Display": "1.2-inch Super AMOLED",
+        "Model": "Galaxy Watch Ultra2",
+        "Display": "1.52 inch Super AMOLED",
         "Resolution": "396 x 396",
-        "Processor": "Exynos W920",
-        "RAM": "1.5GB",
-        "Storage": "16GB",
-        "Battery": "247mAh",
-        "Operating System": "Wear OS"
+        "Processor": "Exynos W1000",
+        "RAM": "2 GB",
+        "Storage": "32 GB",
+        "Battery": "800mAh",
+        "Operating System": "Wear OS 7"
       },
       "images": [
-        "",
-        "",
-        "",
-        ""
+        "https://images.samsung.com/is/image/samsung/p6pim/in/f2607/gallery/in-galaxy-watch-ultra2-l710-sm-l715fzsains-thumb-553717153?$Q90_495_330_F_PNG$",
+        "https://images.samsung.com/is/image/samsung/p6pim/in/f2607/gallery/in-galaxy-watch-ultra2-l710-sm-l715fzsains-thumb-553717146?$Q90_495_330_F_PNG$",
+        "https://images.samsung.com/is/image/samsung/p6pim/in/f2607/gallery/in-galaxy-watch-ultra2-l710-sm-l715fzsains-thumb-553717147?$Q90_495_330_F_PNG$",
+        "https://images.samsung.com/is/image/samsung/p6pim/in/f2607/gallery/in-galaxy-watch-ultra2-l710-sm-l715fzsains-thumb-553717148?$Q90_495_330_F_PNG$",
+        "https://images.samsung.com/is/image/samsung/p6pim/in/f2607/gallery/in-galaxy-watch-ultra2-l710-sm-l715fzsains-thumb-553717149?$Q90_495_330_F_PNG$",
+        "https://images.samsung.com/is/image/samsung/p6pim/in/f2607/gallery/in-galaxy-watch-ultra2-l710-sm-l715fzsains-thumb-553717150?$Q90_495_330_F_PNG$",
+        "https://images.samsung.com/is/image/samsung/p6pim/in/sm-l715fzsains/gallery/in-galaxy-watch-ultra2-l710-sm-l715fzsains-thumb-555146073?$Q90_495_330_F_PNG$"
       ]
     },
     {
@@ -345,36 +350,37 @@
       },
       "images": [
         "https://res.cloudinary.com/telia-pim/image/upload/v1725969455/pood/apple/nutitelefonid/iphone-16/sinine/128-gb/myec3hxa/apple-iphone-16-nutitelefon-sinine-eest-tagant-koos.png",
-        "",
-        "",
-        ""
+        "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-16-finish-select-202409-6-1inch_AV2?wid=5120&hei=2880&fmt=webp&qlt=90&.v=UXp1U3VDY3IyR1hNdHZwdFdOLzg1V0tFK1lhSCtYSGRqMUdhR284NTN4L3NSLzZtS1JDN0EvNXZMcnFMK3Rha2d2S3NaRzcrU0dmYjNHTUFiMnlsWFUxSlgrVWMrMzU1OXo2c2JyNjJZTGpvYktJZitWMjFDQ3F6S0JXVFkvYUw&traceId=1",
+        "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-16-finish-select-202409-6-1inch_AV3?wid=5120&hei=2880&fmt=webp&qlt=90&.v=UXp1U3VDY3IyR1hNdHZwdFdOLzg1V0tFK1lhSCtYSGRqMUdhR284NTN4ODJvK2lQeTYzdk8xMjErOEc3QzkwM2d2S3NaRzcrU0dmYjNHTUFiMnlsWFUxSlgrVWMrMzU1OXo2c2JyNjJZTGpic2lOTG5YYkROOW1qdjFOUE5JcTk&traceId=1",
+        "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-16-finish-select-202409-6-1inch_AV4?wid=5120&hei=2880&fmt=webp&qlt=90&.v=UXp1U3VDY3IyR1hNdHZwdFdOLzg1V0tFK1lhSCtYSGRqMUdhR284NTN4OS82RTMzSDl3VGFyY0FzZ0t4OTRCbGd2S3NaRzcrU0dmYjNHTUFiMnlsWFUxSlgrVWMrMzU1OXo2c2JyNjJZTGhvWHY3bFFyS2lpTXJhYUJMQ3JZRnM&traceId=1",
+        "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-16-finish-select-202409-6-1inch_GEO_IN?wid=5120&hei=2880&fmt=webp&qlt=90&.v=UXp1U3VDY3IyR1hNdHZwdFdOLzg1V0tFK1lhSCtYSGRqMUdhR284NTN4L2xhMTY3TWpNaFl0a0k2cUprWlZVbjBoUVhuTWlrY2hIK090ZGZZbk9HeEJWb1BiTjRORlc1Y1lKU3JWempySkpEK1RER1RaU2diTWdKRndORlNvMFVmbW94YnYxc1YvNXZ4emJGL0IxNFp3&traceId=1"
       ]
     },
     {
       "id": "14",
-      "title": "iPhone 16 Pro",
+      "title": "iPhone 18 Pro",
       "brand": "Apple",
-      "price": 119900,
+      "price": 164900,
       "category": "Mobiles",
-      "description": "Apple iPhone 16 Pro with 256GB storage and professional camera features.",
+      "description": "Apple iPhone 18 Pro with 256GB storage and professional camera features.",
       "stock": 8,
-      "image": "",
+      "image": "https://rukminim2.flixcart.com/image/767/767/xif0q/mobile/y/3/n/-original-imahraz4kxuz4rgu.jpeg?q=90",
       "colors": [
         {
-          "name": "Black Titanium",
-          "hex": "#454545"
+          "name": "Burgundy",
+          "hex": "#641B32"
         },
         {
-          "name": "White Titanium",
-          "hex": "#D8D8D8"
+          "name": "Glacier Blue",
+          "hex": "#B7D4E5"
         },
         {
-          "name": "Natural Titanium",
-          "hex": "#A9A49B"
+          "name": "Silver",
+          "hex": "#C9C9C9"
         },
         {
-          "name": "Desert Titanium",
-          "hex": "#BFA58B"
+          "name": "Deep Black",
+          "hex": "#171717"
         }
       ],
       "storageOptions": [
@@ -402,52 +408,54 @@
       "specifications": {
         "Display": "6.3-inch Super Retina XDR OLED",
         "Refresh Rate": "ProMotion up to 120Hz",
-        "Processor": "A18 Pro",
+        "Processor": "A20 Pro",
         "Rear Camera": "48MP Fusion + 48MP Ultra Wide + 12MP Telephoto",
-        "Front Camera": "12MP TrueDepth",
+        "Front Camera": "18MP TrueDepth",
         "Video": "4K Dolby Vision",
         "Connectivity": "5G, Wi-Fi 7, Bluetooth 5.3",
         "Operating System": "iOS",
         "Water Resistance": "IP68"
       },
       "images": [
-        "",
-        "",
-        "",
-        ""
+        "https://rukminim2.flixcart.com/image/767/767/xif0q/mobile/y/3/n/-original-imahraz4kxuz4rgu.jpeg?q=90",
+        "https://rukminim2.flixcart.com/image/767/767/xif0q/mobile/k/v/b/-original-imahraz4nkgjfzn7.jpeg?q=90",
+        "https://rukminim2.flixcart.com/image/767/767/xif0q/mobile/0/k/w/-original-imahr2kgabyz2zyv.jpeg?q=90",
+        "https://rukminim2.flixcart.com/image/767/767/xif0q/mobile/3/j/x/-original-imahr2kgscgwyja4.jpeg?q=90",
+        "https://rukminim2.flixcart.com/image/767/767/xif0q/mobile/b/k/j/-original-imahr2kgqe89wfvg.jpeg?q=90",
+        "https://rukminim2.flixcart.com/image/767/767/xif0q/mobile/q/w/g/-original-imahr2kgqe9bxgxd.jpeg?q=90",
+        "https://rukminim2.flixcart.com/image/767/767/xif0q/mobile/4/a/e/-original-imahr2kgecwrqfqa.jpeg?q=90",
+        "https://rukminim2.flixcart.com/image/767/767/xif0q/mobile/k/x/h/-original-imahr2kgjzpzhhre.jpeg?q=90",
+        "https://rukminim2.flixcart.com/image/767/767/xif0q/mobile/b/y/f/-original-imahr2kg8hzqadrm.jpeg?q=90",
+        "https://rukminim2.flixcart.com/image/767/767/xif0q/mobile/n/u/i/-original-imahr2kgczza9u2t.jpeg?q=90"
       ]
     },
     {
       "id": "15",
-      "title": "iPhone 16 Pro Max",
+      "title": "iPhone 17 Pro",
       "brand": "Apple",
       "price": 144900,
       "category": "Mobiles",
-      "description": "Apple iPhone 16 Pro Max with 256GB storage and large premium display.",
+      "description": "Apple iPhone 17 Pro with 256GB storage and large premium display.",
       "stock": 6,
-      "image": "https://static01.galaxus.com/productimages/5/9/1/2/4/1/9/2/6/5/8/3/0/9/0/0/6/2/7ff4ca9c-9ea3-4318-b04a-51a391dfaedc_cropped.jpg_sea.jpeg",
+      "image": "https://imgs.search.brave.com/fufno4JmjBgmilHo7xn5rvNtBJj0N7bUADTxob8wITI/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/OTEtaW1nLmNvbS9w/aWN0dXJlcy8xNTQ5/MzQtdjgtYXBwbGUt/aXBob25lLTE3LXBy/by1tYXgtbW9iaWxl/LXBob25lLWhyZXMt/NS5qcGc_dHI",
       "colors": [
         {
-          "name": "Black Titanium",
-          "hex": "#454545"
+          "name": "Cosmic Orange",
+          "hex": "#D66A32"
         },
         {
-          "name": "White Titanium",
-          "hex": "#D8D8D8"
+          "name": "Silver",
+          "hex": "#D5D5D3"
         },
         {
-          "name": "Natural Titanium",
-          "hex": "#A9A49B"
-        },
-        {
-          "name": "Desert Titanium",
-          "hex": "#BFA58B"
+          "name": "Deep Blue",
+          "code": "#263C59"
         }
       ],
       "storageOptions": [
         {
           "value": "256GB",
-          "price": 144900,
+          "price": 127900,
           "stock": 6
         },
         {
@@ -462,96 +470,94 @@
         }
       ],
       "specifications": {
-        "Display": "6.9-inch Super Retina XDR OLED",
+        "Display": "6.3-inch Super Retina XDR OLED",
         "Refresh Rate": "ProMotion up to 120Hz",
-        "Processor": "A18 Pro",
-        "Rear Camera": "48MP Fusion + 48MP Ultra Wide + 12MP 5x Telephoto",
+        "Processor": "A19 Pro",
+        "Rear Camera": "48MP Fusion + 48MP Ultra Wide + 48MP Fusion Telephoto",
         "Front Camera": "12MP TrueDepth",
-        "Video": "4K Dolby Vision",
+        "Video": "4K Dolby Vision up to 120fps",
         "Connectivity": "5G, Wi-Fi 7, Bluetooth 5.3",
         "Operating System": "iOS",
         "Water Resistance": "IP68"
       },
       "images": [
-        "https://static01.galaxus.com/productimages/5/9/1/2/4/1/9/2/6/5/8/3/0/9/0/0/6/2/7ff4ca9c-9ea3-4318-b04a-51a391dfaedc_cropped.jpg_sea.jpeg",
-        "",
-        "",
+        "https://rukminim2.flixcart.com/image/767/767/xif0q/mobile/n/v/a/-resized-original-imahft5nxmyqndhf.jpeg?q=90",
+        "https://rukminim2.flixcart.com/image/767/767/xif0q/mobile/q/l/l/-original-imahft5nzymbfwfh.jpeg?q=90",
+        "https://rukminim2.flixcart.com/image/767/767/xif0q/mobile/x/f/k/-original-imahft5nzadqmyzz.jpeg?q=90",
+        "https://rukminim2.flixcart.com/image/767/767/xif0q/mobile/e/s/e/-original-imahft5nbjxjgu6a.jpeg?q=90",
+        "https://rukminim2.flixcart.com/image/767/767/xif0q/mobile/x/c/q/-original-imahft5njwbfyz5u.jpeg?q=90",
+        "https://rukminim2.flixcart.com/image/767/767/xif0q/mobile/q/m/5/-original-imahft5nh6hqzt4g.jpeg?q=90",
+        "https://rukminim2.flixcart.com/image/767/767/xif0q/mobile/g/b/g/-original-imahft5nwvbwaasy.jpeg?q=90",
+        "https://rukminim2.flixcart.com/image/767/767/xif0q/mobile/n/z/y/-original-imahft5n2dzw3rym.jpeg?q=90",
         ""
       ]
     },
     {
       "id": "16",
-      "title": "iPhone 15 Plus",
+      "title": "iPhone DUO",
       "brand": "Apple",
-      "price": 69900,
+      "price": 299900,
       "category": "Mobiles",
-      "description": "Apple iPhone 15 Plus with 128GB storage and large OLED display.",
+      "description": "Apple iPhone Duo with 256GB storage and Foldable display.",
       "stock": 10,
-      "image": "https://bf1af2.akinoncloudcdn.com/products/2024/09/19/32504/8daa3944-5b89-4647-92dc-6e841ad165cf_size3840_cropCenter.jpg",
+      "image": "https://imgs.search.brave.com/XEKWdF-l8MKMx6thwRE1GsjHHyLbYiBisI_hE_0s6i8/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9jZHNh/c3NldHMuYXBwbGUu/Y29tL2xpdmUvN1dV/QVMzNTAvaW1hZ2Vz/L3RlY2gtc3BlY3Mv/aXBob25lLWR1by5w/bmc",
       "colors": [
         {
-          "name": "Black",
-          "hex": "#252525"
+          "name": "Star White",
+          "code": "#E8E7E3"
         },
         {
-          "name": "Blue",
-          "hex": "#A7C7E7"
-        },
-        {
-          "name": "Green",
-          "hex": "#D0E5D2"
-        },
-        {
-          "name": "Yellow",
-          "hex": "#F5E6A8"
-        },
-        {
-          "name": "Pink",
-          "hex": "#F4C7D5"
+          "name": "Night Sky",
+          "code": "#202B3C"
         }
       ],
       "storageOptions": [
         {
-          "value": "128GB",
-          "price": 69900,
+          "value": "256GB",
+          "price": 299900,
           "stock": 10
         },
         {
-          "value": "256GB",
-          "price": null,
-          "stock": null
+          "value": "512GB",
+          "price": 324900,
+          "stock": 3
         },
         {
-          "value": "512GB",
-          "price": null,
-          "stock": null
+          "value": "1TB",
+          "price": 374900,
+          "stock": 1
+        },
+        {
+          "value": "2TB",
+          "price": 449900,
+          "stock": 2
         }
       ],
       "specifications": {
-        "Display": "6.7-inch Super Retina XDR OLED",
-        "Processor": "A16 Bionic",
-        "Rear Camera": "48MP Main + 12MP Ultra Wide",
-        "Front Camera": "12MP TrueDepth",
-        "Connectivity": "5G, Wi-Fi 6, Bluetooth 5.3",
-        "Operating System": "iOS",
+        "Display": "7.6-inch Super Retina XDR OLED",
+        "Processor": "Apple A20 Pro",
+        "Rear Camera": "48MP Main + 48MP Fusion Ultra Wide",
+        "Front Camera": "Center Stage Front Camera",
+        "Connectivity": "5G, Wi-Fi, Bluetooth",
+        "Operating System": "iOS 27",
         "Water Resistance": "IP68"
       },
       "images": [
-        "https://bf1af2.akinoncloudcdn.com/products/2024/09/19/32504/8daa3944-5b89-4647-92dc-6e841ad165cf_size3840_cropCenter.jpg",
-        "",
-        "",
-        ""
+        "https://imgs.search.brave.com/XEKWdF-l8MKMx6thwRE1GsjHHyLbYiBisI_hE_0s6i8/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9jZHNh/c3NldHMuYXBwbGUu/Y29tL2xpdmUvN1dV/QVMzNTAvaW1hZ2Vz/L3RlY2gtc3BlY3Mv/aXBob25lLWR1by5w/bmc",
+        "https://imgs.search.brave.com/kir96y9pmznk06O-zOt3C1guduGAwCNkP76MBHjt4oo/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/YXBwbGUuY29tL3Yv/aXBob25lLWR1by9m/L2ltYWdlcy9vdmVy/dmlldy9tZWRpYS1o/ZXJvL2hlcm9fZW5k/ZnJhbWVfX2dkdDNs/M3NwYXFpZV9sYXJn/ZS5qcGc",
+        "https://imgs.search.brave.com/YA_tcAkYb8ptRRN9HeHfcUEHIT_Yt-KAIQCPcrxI-uw/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pbWFn/ZXMubWFjcnVtb3Jz/LmNvbS9hcnRpY2xl/LW5ldy8yMDI2LzA5/L2lwaG9uZS1kdW8t/aGVyby5qcGc",
+        "https://imgs.search.brave.com/ZiyoP2PSMGTviEnnBWyWwRvjrqkQjandPvVXImJvweA/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/YXBwbGUuY29tL3Yv/aXBob25lLWR1by9m/L2ltYWdlcy9vdmVy/dmlldy9jYW1lcmEv/aGVyb19yaWdodF9f/Z2s5cndoejRrZHFx/X2xhcmdlLmpwZw"
       ]
     },
     {
       "id": "17",
       "title": "Samsung Galaxy S25",
       "brand": "Samsung",
-      "price": 80999,
+      "price": 62499,
       "category": "Mobiles",
       "description": "Samsung flagship smartphone with powerful performance and AMOLED display.",
       "stock": 9,
-      "image": "https://www.megavente.fr/image/cache/catalog/Samsung/SIM-Free-Samsung-Galaxy-S25-5G-256GB-AI-Mobile-Phone-Navy-1-1-800x800h.png",
+      "image": "https://imgs.search.brave.com/4cAI3f1xmeYrIuFHHixeWGkArpCyIxfyiYzMYEqNHiM/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/OTEtaW1nLmNvbS9w/aWN0dXJlcy8xNTI3/MzgtdjYtc2Ftc3Vu/Zy1nYWxheHktczI1/LW1vYmlsZS1waG9u/ZS1ocmVzLTM1Lmpw/Zz90cg",
       "colors": [
         {
           "name": "Navy",
@@ -602,9 +608,9 @@
       },
       "images": [
         "https://www.megavente.fr/image/cache/catalog/Samsung/SIM-Free-Samsung-Galaxy-S25-5G-256GB-AI-Mobile-Phone-Navy-1-1-800x800h.png",
-        "https://images.samsung.com/is/image/samsung/assets/in/2501/smartphones/galaxy-s25/specs/163x346_Silver_Shadow_P1.jpg?$LazyLoad_Home_JPG$=",
-        "https://images.samsung.com/is/image/samsung/assets/in/2501/smartphones/galaxy-s25/specs/163x346_Icyblue_P1.jpg?$LazyLoad_Home_JPG$=",
-        "https://images.samsung.com/is/image/samsung/assets/in/2501/smartphones/galaxy-s25/specs/163x346_Mint_P1.jpg?$LazyLoad_Home_JPG$="
+        "https://m.media-amazon.com/images/I/61tLhXIzMtL._SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/71pDQ+941HL._SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/71mTxksOEvL._SL1500_.jpg"
       ]
     },
     {
@@ -615,7 +621,7 @@
       "category": "Mobiles",
       "description": "Samsung premium smartphone with S Pen and advanced camera system.",
       "stock": 5,
-      "image": "https://welectronics.com/images/stories/virtuemart/product/SamsungGalaxyS25Ultrablack538.jpg",
+      "image": "https://imgs.search.brave.com/A7iot2lpH_VmxXbBlVzRcyfdaL7FOlOEFlFSZJouoEg/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9jZG4x/LnNtYXJ0cHJpeC5j/b20vcngtaWJkMFRC/UkpZLXc0MjAtaDQy/MC9zYW1zdW5nLWdh/bGF4eS1zMjUtdS53/ZWJw",
       "colors": [
         {
           "name": "Titanium Black",
@@ -678,7 +684,7 @@
       "category": "Mobiles",
       "description": "Samsung mid-range smartphone with Super AMOLED display.",
       "stock": 14,
-      "image": "https://mobileplanet.ua/uploads/product/2025-3-14/samsung-galaxy-a56-5g-8-256gb-awesome-graphite-sm-3387041.webp",
+      "image": "https://imgs.search.brave.com/Z-EtHpYZGxjZONEZSzUuSqn6wpMdnSQyZ72_h_ntFLk/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/OTEtaW1nLmNvbS9w/aWN0dXJlcy8xNTQ5/MjMtdjEzLXNhbXN1/bmctZ2FsYXh5LWE1/Ni1tb2JpbGUtcGhv/bmUtaHJlcy0xMy5q/cGc_dHI",
       "colors": [
         {
           "name": "Awesome Graphite",
@@ -724,9 +730,11 @@
       },
       "images": [
         "https://mobileplanet.ua/uploads/product/2025-3-14/samsung-galaxy-a56-5g-8-256gb-awesome-graphite-sm-3387041.webp",
-        "",
-        "",
-        ""
+        "https://rukminim2.flixcart.com/image/767/767/xif0q/mobile/u/h/b/-original-imahggs45knpb4gs.jpeg?q=90",
+        "https://rukminim2.flixcart.com/image/767/767/xif0q/mobile/o/q/8/-original-imahggs4sybfsagf.jpeg?q=90",
+        "https://rukminim2.flixcart.com/image/767/767/xif0q/mobile/f/z/f/-original-imahggs4g53shthy.jpeg?q=90",
+        "https://rukminim2.flixcart.com/image/767/767/xif0q/mobile/e/q/z/-original-imahggs4z6y5xyct.jpeg?q=90",
+        "https://rukminim2.flixcart.com/image/767/767/xif0q/mobile/p/u/j/-original-imahggs4fqmq6fjh.jpeg?q=90"
       ]
     },
     {
@@ -737,7 +745,7 @@
       "category": "Mobiles",
       "description": "OnePlus flagship Android smartphone with powerful performance.",
       "stock": 7,
-      "image": "https://thumb.pccomponentes.com/w-530-530/articles/1086/10866329/1178-oneplus-13-5g-16gb-512gb-682-blanco-9e9cd70d-7c69-4f5e-a805-04fff4498f41.jpg",
+      "image": "https://imgs.search.brave.com/-U-kD_47FQEAxvSgpd8CZHU69nZHEAjC0gF7CmwHtRc/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9vYXNp/cy5vcHN0YXRpY3Mu/Y29tL2NvbnRlbnQv/ZGFtL29hc2lzL3Bh/Z2UvMjAyNC9nbG9i/YWwvcGhvbmVzLzEz/L3NwZWNzLzEzLWJs/dWUucG5n",
       "colors": [
         {
           "name": "Midnight Ocean",
@@ -783,10 +791,11 @@
         "Water Resistance": "IP68/IP69"
       },
       "images": [
-        "https://thumb.pccomponentes.com/w-530-530/articles/1086/10866329/1178-oneplus-13-5g-16gb-512gb-682-blanco-9e9cd70d-7c69-4f5e-a805-04fff4498f41.jpg",
-        "",
-        "",
-        ""
+        "https://imgs.search.brave.com/-U-kD_47FQEAxvSgpd8CZHU69nZHEAjC0gF7CmwHtRc/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9vYXNp/cy5vcHN0YXRpY3Mu/Y29tL2NvbnRlbnQv/ZGFtL29hc2lzL3Bh/Z2UvMjAyNC9nbG9i/YWwvcGhvbmVzLzEz/L3NwZWNzLzEzLWJs/dWUucG5n",
+        "https://rukminim2.flixcart.com/image/767/767/xif0q/mobile/a/x/j/13-cph2649-oneplus-original-imahavnqbgbe7qgr.jpeg?q=90",
+        "https://rukminim2.flixcart.com/image/767/767/xif0q/mobile/i/2/j/13-cph2649-oneplus-original-imahavnqtnxuyzaz.jpeg?q=90",
+        "https://rukminim2.flixcart.com/image/767/767/xif0q/mobile/p/f/n/13-cph2649-oneplus-original-imahavnqymmrpajk.jpeg?q=90",
+        "https://rukminim2.flixcart.com/image/767/767/xif0q/mobile/t/3/m/13-cph2649-oneplus-original-imahavnqqqfpjdwg.jpeg?q=90"
       ]
     },
     {
@@ -842,9 +851,13 @@
       },
       "images": [
         "https://digitalcontent.api.tesco.com/v2/media/tescomobile/2450797b-6b36-4e40-897a-eaf8e46aae10/Pixel%2B9%2BObsidian%2BHERO.jpeg?h=960&w=960",
-        "",
-        "",
-        ""
+        "https://rukminim2.flixcart.com/image/767/767/xif0q/mobile/b/r/n/-original-imahggetz2sau2hm.jpeg?q=90",
+        "https://rukminim2.flixcart.com/image/767/767/xif0q/mobile/d/n/l/-original-imahgget9zchzzgg.jpeg?q=90",
+        "https://rukminim2.flixcart.com/image/767/767/xif0q/mobile/7/t/u/-original-imahggetktahgqg7.jpeg?q=90",
+        "https://rukminim2.flixcart.com/image/767/767/xif0q/mobile/u/t/h/-original-imahggetfzmkjrjt.jpeg?q=90",
+        "https://rukminim2.flixcart.com/image/767/767/xif0q/mobile/4/r/v/-original-imahggetynph9ypk.jpeg?q=90",
+        "https://rukminim2.flixcart.com/image/767/767/xif0q/mobile/y/u/s/-original-imahggetjjbjf5cm.jpeg?q=90",
+        "https://rukminim2.flixcart.com/image/767/767/xif0q/mobile/u/y/o/-original-imahggetjvznnxqg.jpeg?q=90"
       ]
     },
     {
@@ -855,7 +868,7 @@
       "category": "Mobiles",
       "description": "Redmi smartphone with high-resolution camera and AMOLED display.",
       "stock": 16,
-      "image": "",
+      "image": "https://imgs.search.brave.com/ch5a0pjnlkQ8Lw96lmmAhxlhM_zbbYGm3ZzRElV80a8/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9mZG4y/LmdzbWFyZW5hLmNv/bS92di9waWNzL3hp/YW9taS94aWFvbWkt/cmVkbWktbm90ZS0x/NC1wcm8tNWctMS5q/cGc",
       "colors": [
         {
           "name": "Midnight Black",
@@ -895,10 +908,15 @@
         "Variant": "Confirm 4G or 5G model"
       },
       "images": [
-        "",
-        "",
-        "",
-        ""
+        "https://imgs.search.brave.com/ch5a0pjnlkQ8Lw96lmmAhxlhM_zbbYGm3ZzRElV80a8/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9mZG4y/LmdzbWFyZW5hLmNv/bS92di9waWNzL3hp/YW9taS94aWFvbWkt/cmVkbWktbm90ZS0x/NC1wcm8tNWctMS5q/cGc",
+        "https://rukminim2.flixcart.com/image/767/767/xif0q/mobile/y/6/g/-original-imahem3gz94mcnrz.jpeg?q=90",
+        "https://rukminim2.flixcart.com/image/767/767/xif0q/mobile/h/l/g/-original-imahem3ggmaj7bju.jpeg?q=90",
+        "https://rukminim2.flixcart.com/image/767/767/xif0q/mobile/v/u/x/-original-imahem3gjzpe2njw.jpeg?q=90",
+        "https://rukminim2.flixcart.com/image/767/767/xif0q/mobile/7/s/s/-original-imahem3gngyp6kqm.jpeg?q=90",
+        "https://rukminim2.flixcart.com/image/767/767/xif0q/mobile/w/p/6/-original-imahem3g9stqgkqq.jpeg?q=90",
+        "https://rukminim2.flixcart.com/image/767/767/xif0q/mobile/0/t/t/-original-imahem3g4fjygym4.jpeg?q=90",
+        "https://rukminim2.flixcart.com/image/767/767/xif0q/mobile/e/f/l/-original-imahem3g2tmwfsbf.jpeg?q=90",
+        "https://rukminim2.flixcart.com/image/767/767/xif0q/mobile/x/k/2/-original-imahem3gpsyuj7fq.jpeg?q=90"
       ]
     },
     {
@@ -909,7 +927,7 @@
       "category": "Laptops",
       "description": "Apple MacBook Air with M4 chip, 16GB unified memory and 256GB SSD.",
       "stock": 7,
-      "image": "",
+      "image": "https://imgs.search.brave.com/fWo8skwZ15YB5F0Bexl1fZqgZJUW_uWhoTUoXZrxJKs/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9sb3dl/bmRtYWMuY29tL3dw/LWNvbnRlbnQvdXBs/b2Fkcy9tYmExMy1t/NC1za3libHVlLWdh/bGxlcnkxLTIwMjUw/My5wbmc",
       "colors": [
         {
           "name": "Sky Blue",
@@ -957,10 +975,15 @@
         "Ports": "MagSafe 3, Thunderbolt / USB-C"
       },
       "images": [
-        "",
-        "",
-        "",
-        ""
+        "https://imgs.search.brave.com/fWo8skwZ15YB5F0Bexl1fZqgZJUW_uWhoTUoXZrxJKs/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9sb3dl/bmRtYWMuY29tL3dw/LWNvbnRlbnQvdXBs/b2Fkcy9tYmExMy1t/NC1za3libHVlLWdh/bGxlcnkxLTIwMjUw/My5wbmc",
+        "https://rukminim2.flixcart.com/image/767/767/xif0q/computer/r/s/s/-original-imahayjpmzazpcwj.jpeg?q=90",
+        "https://rukminim2.flixcart.com/image/767/767/xif0q/computer/t/b/i/-original-imahayjpe2mwhugv.jpeg?q=90",
+        "https://rukminim2.flixcart.com/image/767/767/xif0q/computer/l/y/y/-original-imahayjpzcjbzgbt.jpeg?q=90",
+        "https://rukminim2.flixcart.com/image/767/767/xif0q/computer/r/d/q/-original-imahayjpf3ghhz3d.jpeg?q=90",
+        "https://rukminim2.flixcart.com/image/767/767/xif0q/computer/r/l/v/-original-imahayjpefquymhb.jpeg?q=90",
+        "https://rukminim2.flixcart.com/image/767/767/xif0q/computer/0/o/5/-original-imahayjpze9rzdtr.jpeg?q=90",
+        "https://rukminim2.flixcart.com/image/767/767/xif0q/computer/0/f/t/-original-imahayjpztygbyus.jpeg?q=90",
+        "https://rukminim2.flixcart.com/image/767/767/xif0q/computer/t/m/8/-original-imahayjpqgzuvqgw.jpeg?q=90"
       ]
     },
     {
@@ -971,7 +994,7 @@
       "category": "Laptops",
       "description": "Apple MacBook Pro with M4 chip, Liquid Retina XDR display and 512GB SSD.",
       "stock": 4,
-      "image": "",
+      "image": "https://imgs.search.brave.com/EE_8aJ_XrgCAtqV1kfY-KHUPCuoLduStJaPVT0gwHg4/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tZWRp/YS1pay5jcm9tYS5j/b20vQ3JvbWElMjBB/c3NldHMvQ29tcHV0/ZXJzJTIwUGVyaXBo/ZXJhbHMvTGFwdG9w/L0ltYWdlcy8zMjQy/OThfMF9UMFJEZWJY/bkUucG5nP3VwZGF0/ZWRBdD0xNzgyOTk2/NjQyNTE0JnRyPXct/NDAw",
       "colors": [
         {
           "name": "Space Black",
@@ -1011,21 +1034,25 @@
         "Ports": "Thunderbolt, HDMI, SDXC, MagSafe 3"
       },
       "images": [
-        "",
-        "",
-        "",
-        ""
+        "https://imgs.search.brave.com/EE_8aJ_XrgCAtqV1kfY-KHUPCuoLduStJaPVT0gwHg4/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tZWRp/YS1pay5jcm9tYS5j/b20vQ3JvbWElMjBB/c3NldHMvQ29tcHV0/ZXJzJTIwUGVyaXBo/ZXJhbHMvTGFwdG9w/L0ltYWdlcy8zMjQy/OThfMF9UMFJEZWJY/bkUucG5nP3VwZGF0/ZWRBdD0xNzgyOTk2/NjQyNTE0JnRyPXct/NDAw",
+        "https://rukminim2.flixcart.com/image/767/767/xif0q/computer/8/x/q/-original-imah697n3gngc8ag.jpeg?q=90",
+        "https://rukminim2.flixcart.com/image/767/767/xif0q/computer/n/r/v/-original-imah697namzx2mc6.jpeg?q=90",
+        "https://rukminim2.flixcart.com/image/767/767/xif0q/computer/4/t/j/-original-imah697nrp5jpuad.jpeg?q=90",
+        "https://rukminim2.flixcart.com/image/767/767/xif0q/computer/7/7/v/-original-imah697ngryen8tz.jpeg?q=90",
+        "https://rukminim2.flixcart.com/image/767/767/xif0q/computer/z/1/u/-original-imah697nvgymbc6u.jpeg?q=90",
+        "https://rukminim2.flixcart.com/image/767/767/xif0q/computer/j/8/t/-original-imah697nycbkpxuy.jpeg?q=90",
+        "https://rukminim2.flixcart.com/image/767/767/xif0q/computer/n/5/y/-original-imah697nupeg5a2x.jpeg?q=90"
       ]
     },
     {
       "id": "25",
       "title": "MacBook Air M3",
       "brand": "Apple",
-      "price": 89900,
+      "price": 114900,
       "category": "Laptops",
       "description": "Apple MacBook Air with M3 chip, 8GB unified memory and 256GB SSD.",
       "stock": 6,
-      "image": "",
+      "image": "https://imgs.search.brave.com/d29Tj57ZSyW84EtylaKVR_XvmFfWG__HdiU12OCMAjY/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9jZHNh/c3NldHMuYXBwbGUu/Y29tL2xpdmUvN1dV/QVMzNTAvaW1hZ2Vz/L3RlY2gtc3BlY3Mv/bWJhXzEzX20zXzIw/MjRfaGVyby5wbmc",
       "colors": [
         {
           "name": "Midnight",
@@ -1072,10 +1099,15 @@
         "Ports": "MagSafe 3, Thunderbolt / USB-C"
       },
       "images": [
-        "",
-        "",
-        "",
-        ""
+        "https://imgs.search.brave.com/d29Tj57ZSyW84EtylaKVR_XvmFfWG__HdiU12OCMAjY/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9jZHNh/c3NldHMuYXBwbGUu/Y29tL2xpdmUvN1dV/QVMzNTAvaW1hZ2Vz/L3RlY2gtc3BlY3Mv/bWJhXzEzX20zXzIw/MjRfaGVyby5wbmc",
+        "https://rukminim2.flixcart.com/image/767/767/xif0q/computer/3/e/r/-original-imagypv6fbr27d22.jpeg?q=90",
+        "https://rukminim2.flixcart.com/image/767/767/xif0q/computer/e/d/5/-original-imagypv6mrwkrdh3.jpeg?q=90",
+        "https://rukminim2.flixcart.com/image/767/767/xif0q/computer/1/n/p/-original-imagypv6mgewjynr.jpeg?q=90",
+        "https://rukminim2.flixcart.com/image/767/767/xif0q/computer/4/o/v/-original-imagypv6y8bntxqn.jpeg?q=90",
+        "https://rukminim2.flixcart.com/image/767/767/xif0q/computer/w/x/j/-original-imagypv6acxawznf.jpeg?q=90",
+        "https://rukminim2.flixcart.com/image/767/767/xif0q/computer/w/d/u/-original-imagypv6psuhzqby.jpeg?q=90",
+        "https://rukminim2.flixcart.com/image/767/767/xif0q/computer/5/x/u/-original-imagypv6bu8npz9q.jpeg?q=90",
+        "https://rukminim2.flixcart.com/image/767/767/xif0q/computer/j/8/w/-original-imagypv6qhhre2vz.jpeg?q=90"
       ]
     },
     {
@@ -1086,7 +1118,7 @@
       "category": "Laptops",
       "description": "Dell laptop with Intel Core i5 processor, 16GB RAM and 512GB SSD.",
       "stock": 10,
-      "image": "",
+      "image": "https://imgs.search.brave.com/qGIim0sN95TgIFi6izoo0f0NOZqmqDzHrijub0Ka69E/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9sc21l/ZGlhLmxpbmtlci1j/ZG4ubmV0LzI2NzA4/OS8yMDI2LzE0ODM4/NTM5LnBuZz9kPTQw/MHg0MDA",
       "colors": [
         {
           "name": "Platinum Silver",
@@ -1124,10 +1156,10 @@
         "Ports": "USB, HDMI, Audio"
       },
       "images": [
-        "",
-        "",
-        "",
-        ""
+        "https://imgs.search.brave.com/qGIim0sN95TgIFi6izoo0f0NOZqmqDzHrijub0Ka69E/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9sc21l/ZGlhLmxpbmtlci1j/ZG4ubmV0LzI2NzA4/OS8yMDI2LzE0ODM4/NTM5LnBuZz9kPTQw/MHg0MDA",
+        "https://rukminim2.flixcart.com/image/767/767/xif0q/computer/y/e/c/dc15250-thin-and-light-laptop-dell-original-imahhqztkhss8grf.jpeg?q=90",
+        "https://rukminim2.flixcart.com/image/767/767/xif0q/computer/g/z/k/dell-inspiron-15-dc15250-thin-and-light-laptop-dell-original-imahhyrkcyegbg3y.jpeg?q=90",
+        "https://rukminim2.flixcart.com/image/767/767/xif0q/computer/g/u/i/dell-inspiron-15-dc15250-thin-and-light-laptop-dell-original-imahhyrk9xazvnyf.jpeg?q=90"
       ]
     },
     {
@@ -1138,7 +1170,7 @@
       "category": "Laptops",
       "description": "Premium Dell laptop with Intel Core Ultra processor and compact display.",
       "stock": 5,
-      "image": "",
+      "image": "https://imgs.search.brave.com/edOo1wq7oSdIVFmbZerr3Vh-nXsKQIhtGwW8V6RdfeE/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pLmRl/bGwuY29tL2lzL2lt/YWdlL0RlbGxDb250/ZW50L2NvbnRlbnQv/ZGFtL3NzMi9wYWdl/LXNwZWNpZmljL2Rl/bGwtY29tLWxhbmRp/bmctcGFnZS94cHMv/eHBzLTEzLWhvdmVy/LnBuZw",
       "colors": [
         {
           "name": "Platinum",
@@ -1176,10 +1208,16 @@
         "Design": "Premium Thin and Lightweight"
       },
       "images": [
-        "",
-        "",
-        "",
-        ""
+        "https://imgs.search.brave.com/edOo1wq7oSdIVFmbZerr3Vh-nXsKQIhtGwW8V6RdfeE/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pLmRl/bGwuY29tL2lzL2lt/YWdlL0RlbGxDb250/ZW50L2NvbnRlbnQv/ZGFtL3NzMi9wYWdl/LXNwZWNpZmljL2Rl/bGwtY29tLWxhbmRp/bmctcGFnZS94cHMv/eHBzLTEzLWhvdmVy/LnBuZw",
+        "https://rukminim2.flixcart.com/image/767/767/xif0q/computer/s/a/0/-original-imaha48fyrzb8mhu.jpeg?q=90",
+        "https://rukminim2.flixcart.com/image/767/767/xif0q/computer/l/u/r/xps-9345-thin-and-light-laptop-dell-original-imah9zgxsr8byv8n.jpeg?q=90",
+        "https://rukminim2.flixcart.com/image/767/767/xif0q/computer/8/3/u/xps-9345-thin-and-light-laptop-dell-original-imah9zgxkdgzhkwg.jpeg?q=90",
+        "https://rukminim2.flixcart.com/image/767/767/xif0q/computer/o/y/z/xps-9345-thin-and-light-laptop-dell-original-imah9zgxxjgg7bfn.jpeg?q=90",
+        "https://rukminim2.flixcart.com/image/767/767/xif0q/computer/p/f/g/xps-9345-thin-and-light-laptop-dell-original-imah9zgxcyzf4bca.jpeg?q=90",
+        "https://rukminim2.flixcart.com/image/767/767/xif0q/computer/k/v/f/xps-9345-thin-and-light-laptop-dell-original-imah9zgxkf3ewdmw.jpeg?q=90",
+        "https://rukminim2.flixcart.com/image/767/767/xif0q/computer/z/t/5/xps-9345-thin-and-light-laptop-dell-original-imah9zgxqzgygqgc.jpeg?q=90",
+        "https://rukminim2.flixcart.com/image/767/767/xif0q/computer/l/w/e/xps-9345-thin-and-light-laptop-dell-original-imah9zgxwwghj2te.jpeg?q=90",
+        "https://rukminim2.flixcart.com/image/767/767/xif0q/computer/5/c/t/xps-9345-thin-and-light-laptop-dell-original-imah9zgxk8r4yazg.jpeg?q=90"
       ]
     },
     {
@@ -1190,7 +1228,7 @@
       "category": "Laptops",
       "description": "HP laptop with Intel Core i5, 16GB RAM and 512GB SSD.",
       "stock": 9,
-      "image": "",
+      "image": "https://imgs.search.brave.com/Zju9qPinQPWQXn6d7UcG2h81zCxTzfjc4OTaGDr65Gk/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tZWRp/YS1pay5jcm9tYS5j/b20vQ3JvbWElMjBB/c3NldHMvQ29tcHV0/ZXJzJTIwUGVyaXBo/ZXJhbHMvTGFwdG9w/L0ltYWdlcy8yNzI3/NzFfOV9va2ZuajEu/cG5n",
       "colors": [
         {
           "name": "Natural Silver",
@@ -1228,21 +1266,21 @@
         "Ports": "USB, HDMI, Audio"
       },
       "images": [
-        "",
-        "",
-        "",
-        ""
+        "https://imgs.search.brave.com/Zju9qPinQPWQXn6d7UcG2h81zCxTzfjc4OTaGDr65Gk/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tZWRp/YS1pay5jcm9tYS5j/b20vQ3JvbWElMjBB/c3NldHMvQ29tcHV0/ZXJzJTIwUGVyaXBo/ZXJhbHMvTGFwdG9w/L0ltYWdlcy8yNzI3/NzFfOV9va2ZuajEu/cG5n",
+        "https://rukminim2.flixcart.com/image/767/767/xif0q/computer/v/o/t/15-eg2009tu-thin-and-light-laptop-hp-original-imah2mwyqhmxevyg.jpeg?q=90",
+        "https://rukminim2.flixcart.com/image/767/767/xif0q/computer/m/b/e/15-eg3036tu-thin-and-light-laptop-hp-original-imahyq4ngejwch3h.jpeg?q=90",
+        "https://rukminim2.flixcart.com/image/767/767/xif0q/computer/c/s/z/15-eg3036tu-thin-and-light-laptop-hp-original-imahyq4nggcfgyqj.jpeg?q=90"
       ]
     },
     {
       "id": "29",
       "title": "HP Victus Gaming Laptop",
       "brand": "HP",
-      "price": 84990,
+      "price": 97990,
       "category": "Laptops",
       "description": "HP gaming laptop with dedicated graphics and high refresh rate display.",
       "stock": 6,
-      "image": "https://brightstarcomp.com/cdn/shop/files/Web_Victus_15_PBlue_4.jpg?v=1752551328&width=1946",
+      "image": "https://imgs.search.brave.com/ELt0Bn74WA79787qvS0N7SSNLfGkETfPLefm03afvqo/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/aHAuY29tL2NvbnRl/bnQvZGFtL3NpdGVz/L29tZW4vd29ybGR3/aWRlL2xhcHRvcHMv/MjAyMi12aWN0dXMt/MTUtaW50ZWwvSGVy/byUyMEltYWdlJTIw/MS5wbmc",
       "colors": [
         {
           "name": "Performance Blue",
@@ -1276,10 +1314,16 @@
         "Connectivity": "Wi-Fi, Bluetooth"
       },
       "images": [
-        "https://brightstarcomp.com/cdn/shop/files/Web_Victus_15_PBlue_4.jpg?v=1752551328&width=1946",
-        "",
-        "",
-        ""
+        "https://imgs.search.brave.com/ELt0Bn74WA79787qvS0N7SSNLfGkETfPLefm03afvqo/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/aHAuY29tL2NvbnRl/bnQvZGFtL3NpdGVz/L29tZW4vd29ybGR3/aWRlL2xhcHRvcHMv/MjAyMi12aWN0dXMt/MTUtaW50ZWwvSGVy/byUyMEltYWdlJTIw/MS5wbmc",
+        "https://rukminim2.flixcart.com/image/767/767/xif0q/computer/f/5/j/-original-imahrz92h2zqqpgs.jpeg?q=90",
+        "https://rukminim2.flixcart.com/image/767/767/xif0q/computer/q/0/g/-original-imahjqwxhaghhc4z.jpeg?q=90",
+        "https://rukminim2.flixcart.com/image/767/767/xif0q/computer/f/n/p/-original-imahjqwxc526t8df.jpeg?q=90",
+        "https://rukminim2.flixcart.com/image/767/767/xif0q/computer/8/l/3/-original-imahjqwxgbrhctjf.jpeg?q=90",
+        "https://rukminim2.flixcart.com/image/767/767/xif0q/computer/r/i/w/-original-imahjqwxguduep2f.jpeg?q=90",
+        "https://rukminim2.flixcart.com/image/767/767/xif0q/computer/k/7/f/-original-imahjqwxfvymgchw.jpeg?q=90",
+        "https://rukminim2.flixcart.com/image/767/767/xif0q/computer/w/9/h/-original-imahjqwxxjhzcrau.jpeg?q=90",
+        "https://rukminim2.flixcart.com/image/767/767/xif0q/computer/1/8/u/-original-imahjqwxsf9za6sz.jpeg?q=90",
+        "https://rukminim2.flixcart.com/image/767/767/xif0q/computer/q/u/m/-original-imahjqwxxb9gzzvt.jpeg?q=90"
       ]
     },
     {
@@ -1290,7 +1334,7 @@
       "category": "Laptops",
       "description": "ASUS laptop with Intel Core i5, 16GB RAM and 512GB SSD.",
       "stock": 11,
-      "image": "",
+      "image": "https://imgs.search.brave.com/8wpZWU2tuF1e-GErAirub9DfuRvNyJNsGlJLhhamWPY/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9kbGNk/bndlYmltZ3MuYXN1/cy5jb20vZ2Fpbi9k/NzZhNDFiYy03ODBl/LTQxZWYtOTM4Yi00/ZWU4YWM0YTU2MzQv/dzgwMA",
       "colors": [
         {
           "name": "Cool Silver",
@@ -1328,10 +1372,12 @@
         "Keyboard": "Chiclet Keyboard"
       },
       "images": [
-        "",
-        "",
-        "",
-        ""
+        "https://imgs.search.brave.com/8wpZWU2tuF1e-GErAirub9DfuRvNyJNsGlJLhhamWPY/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9kbGNk/bndlYmltZ3MuYXN1/cy5jb20vZ2Fpbi9k/NzZhNDFiYy03ODBl/LTQxZWYtOTM4Yi00/ZWU4YWM0YTU2MzQv/dzgwMA",
+        "https://rukminim2.flixcart.com/image/767/767/xif0q/computer/h/w/o/-original-imahths8wz7ky7gm.jpeg?q=90",
+        "https://rukminim2.flixcart.com/image/767/767/xif0q/computer/z/i/0/-original-imahmbf8sgad5zyf.jpeg?q=90",
+        "https://rukminim2.flixcart.com/image/767/767/xif0q/computer/j/y/4/-original-imahfcztz4gfdjrb.jpeg?q=90",
+        "https://rukminim2.flixcart.com/image/767/767/xif0q/computer/m/v/m/-original-imahzymmxyatq8gr.jpeg?q=90",
+        "https://rukminim2.flixcart.com/image/767/767/xif0q/computer/6/h/i/-original-imahfcztekszysfn.jpeg?q=90"
       ]
     },
     {
@@ -1342,7 +1388,7 @@
       "category": "Laptops",
       "description": "High-performance gaming laptop with dedicated graphics.",
       "stock": 4,
-      "image": "",
+      "image": "https://imgs.search.brave.com/nstUY7a0wPHpDlwtSTpU0o1xGS328ZhNtO4v-Hqnqic/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9kbGNk/bndlYmltZ3MuYXN1/cy5jb20vZ2Fpbi9B/NTZDMDk3MS00MzU3/LTQzMUItQTQ4OC05/QkNFNkY2OUIzNDMv/dzEwMDAvaDczMg",
       "colors": [
         {
           "name": "Eclipse Gray",
@@ -1381,21 +1427,26 @@
         "Keyboard": "RGB Backlit Keyboard"
       },
       "images": [
-        "",
-        "",
-        "",
-        ""
+        "https://imgs.search.brave.com/nstUY7a0wPHpDlwtSTpU0o1xGS328ZhNtO4v-Hqnqic/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9kbGNk/bndlYmltZ3MuYXN1/cy5jb20vZ2Fpbi9B/NTZDMDk3MS00MzU3/LTQzMUItQTQ4OC05/QkNFNkY2OUIzNDMv/dzEwMDAvaDczMg",
+        "https://rukminim2.flixcart.com/image/767/767/xif0q/computer/w/m/i/-original-imahg53u5vwwzcxm.jpeg?q=90",
+        "https://rukminim2.flixcart.com/image/767/767/xif0q/computer/e/z/k/-original-imahg53uzhg9n9b4.jpeg?q=90",
+        "https://rukminim2.flixcart.com/image/767/767/xif0q/computer/z/j/p/-original-imahg53uzzzyfhgb.jpeg?q=90",
+        "https://rukminim2.flixcart.com/image/767/767/xif0q/computer/j/y/x/-original-imahg53uq6qzhrdm.jpeg?q=90",
+        "https://rukminim2.flixcart.com/image/767/767/xif0q/computer/1/c/2/-original-imahg53ugjg9gtrw.jpeg?q=90",
+        "https://rukminim2.flixcart.com/image/767/767/xif0q/computer/x/b/7/-original-imahg53utyzm3tzg.jpeg?q=90",
+        "https://rukminim2.flixcart.com/image/767/767/xif0q/computer/m/m/f/-original-imahg53udhadppth.jpeg?q=90",
+        "https://rukminim2.flixcart.com/image/767/767/xif0q/computer/k/q/b/-original-imahg53uhzggaa4f.jpeg?q=90"
       ]
     },
     {
       "id": "32",
       "title": "Lenovo IdeaPad Slim 5",
       "brand": "Lenovo",
-      "price": 67990,
+      "price": 110991,
       "category": "Laptops",
       "description": "Lenovo laptop with AMD Ryzen processor, 16GB RAM and 512GB SSD.",
       "stock": 8,
-      "image": "https://mc.bajajfinserv.in/media/catalog/product/8/3/83bf0048in_base.jpeg",
+      "image": "https://imgs.search.brave.com/WzGblrLfiYB9ORHSXJr_wCWVlPknIWMAVwbCqCfQxq0/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tZWRp/YS1pay5jcm9tYS5j/b20vQ3JvbWElMjBB/c3NldHMvQ29tcHV0/ZXJzJTIwUGVyaXBo/ZXJhbHMvTGFwdG9w/L0ltYWdlcy8yNzI3/MjBfMjBfb3dwN3Nv/LnBuZw",
       "colors": [
         {
           "name": "Cloud Grey",
@@ -1433,51 +1484,140 @@
         "Design": "Slim and Lightweight"
       },
       "images": [
-        "https://mc.bajajfinserv.in/media/catalog/product/8/3/83bf0048in_base.jpeg",
-        "",
-        "",
-        ""
+        "https://imgs.search.brave.com/WzGblrLfiYB9ORHSXJr_wCWVlPknIWMAVwbCqCfQxq0/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tZWRp/YS1pay5jcm9tYS5j/b20vQ3JvbWElMjBB/c3NldHMvQ29tcHV0/ZXJzJTIwUGVyaXBo/ZXJhbHMvTGFwdG9w/L0ltYWdlcy8yNzI3/MjBfMjBfb3dwN3Nv/LnBuZw",
+        "https://rukminim2.flixcart.com/image/767/767/xif0q/computer/p/a/1/-original-imahg533vfgbqdfv.jpeg?q=90",
+        "https://rukminim2.flixcart.com/image/767/767/xif0q/computer/y/a/3/-original-imahg533gpjdgrzz.jpeg?q=90",
+        "https://rukminim2.flixcart.com/image/767/767/xif0q/computer/l/x/x/-original-imahg533spghghnu.jpeg?q=90",
+        "https://rukminim2.flixcart.com/image/767/767/xif0q/computer/j/o/2/-original-imahg533dufm7dhs.jpeg?q=90"
       ]
     }
   ],
   "users": [
     {
-      "id": "9yRveXAC0l0",
-      "name": "Shadil",
-      "email": "shadil400025@gmail.com",
-      "password": "123456",
+      "name": "admin",
+      "email": "admin@gmail.com",
+      "password": "Admin@123",
+      "id": "maMI8YH0XSA",
       "address": {
-        "fullName": "Shadil",
+        "fullName": "admin",
         "phone": "8943400025",
-        "email": "shadil400025@gmail.com",
-        "house": "dsfvaedv",
-        "street": "SFV",
+        "email": "admin@gmail.com",
+        "house": "admin(H)",
+        "street": "admin area",
         "landmark": "",
-        "city": "ADV",
-        "state": "qad",
-        "pincode": "676553"
+        "city": "admin city",
+        "state": "admin state",
+        "pincode": "578596"
       }
     }
   ],
-  "orders": [],
-  "colors": [
+  "orders": [
     {
-      "name": "Black",
-      "hex": "#222222",
-      "id": "nVv2H2x7bY0"
-    },
-    {
-      "name": "Silver",
-      "hex": "#C0C0C0",
-      "id": "LS-1M79ncwA"
-    },
-    {
-      "name": "Purple",
-      "hex": "#B6A1D0",
-      "id": "zxgoz4lqBsc"
+      "userId": "maMI8YH0XSA",
+      "items": [
+        {
+          "id": "24",
+          "title": "MacBook Pro M4",
+          "brand": "Apple",
+          "price": 169900,
+          "category": "Laptops",
+          "description": "Apple MacBook Pro with M4 chip, Liquid Retina XDR display and 512GB SSD.",
+          "stock": 4,
+          "image": "https://imgs.search.brave.com/EE_8aJ_XrgCAtqV1kfY-KHUPCuoLduStJaPVT0gwHg4/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tZWRp/YS1pay5jcm9tYS5j/b20vQ3JvbWElMjBB/c3NldHMvQ29tcHV0/ZXJzJTIwUGVyaXBo/ZXJhbHMvTGFwdG9w/L0ltYWdlcy8zMjQy/OThfMF9UMFJEZWJY/bkUucG5nP3VwZGF0/ZWRBdD0xNzgyOTk2/NjQyNTE0JnRyPXct/NDAw",
+          "colors": [
+            {
+              "name": "Space Black",
+              "hex": "#292929"
+            },
+            {
+              "name": "Silver",
+              "hex": "#C0C0C0"
+            }
+          ],
+          "storageOptions": [
+            {
+              "value": "512GB SSD",
+              "price": 169900,
+              "stock": 4
+            },
+            {
+              "value": "1TB SSD",
+              "price": null,
+              "stock": null
+            },
+            {
+              "value": "2TB SSD",
+              "price": null,
+              "stock": null
+            }
+          ],
+          "specifications": {
+            "Display": "14.2-inch Liquid Retina XDR",
+            "Resolution": "3024 x 1964",
+            "Refresh Rate": "ProMotion 120Hz",
+            "Processor": "Apple M4",
+            "Memory": "16GB Unified Memory",
+            "Camera": "12MP Center Stage",
+            "Battery Life": "Up to 24 Hours",
+            "Operating System": "macOS",
+            "Ports": "Thunderbolt, HDMI, SDXC, MagSafe 3"
+          },
+          "images": [
+            "https://imgs.search.brave.com/EE_8aJ_XrgCAtqV1kfY-KHUPCuoLduStJaPVT0gwHg4/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tZWRp/YS1pay5jcm9tYS5j/b20vQ3JvbWElMjBB/c3NldHMvQ29tcHV0/ZXJzJTIwUGVyaXBo/ZXJhbHMvTGFwdG9w/L0ltYWdlcy8zMjQy/OThfMF9UMFJEZWJY/bkUucG5nP3VwZGF0/ZWRBdD0xNzgyOTk2/NjQyNTE0JnRyPXct/NDAw",
+            "https://rukminim2.flixcart.com/image/767/767/xif0q/computer/8/x/q/-original-imah697n3gngc8ag.jpeg?q=90",
+            "https://rukminim2.flixcart.com/image/767/767/xif0q/computer/n/r/v/-original-imah697namzx2mc6.jpeg?q=90",
+            "https://rukminim2.flixcart.com/image/767/767/xif0q/computer/4/t/j/-original-imah697nrp5jpuad.jpeg?q=90",
+            "https://rukminim2.flixcart.com/image/767/767/xif0q/computer/7/7/v/-original-imah697ngryen8tz.jpeg?q=90",
+            "https://rukminim2.flixcart.com/image/767/767/xif0q/computer/z/1/u/-original-imah697nvgymbc6u.jpeg?q=90",
+            "https://rukminim2.flixcart.com/image/767/767/xif0q/computer/j/8/t/-original-imah697nycbkpxuy.jpeg?q=90",
+            "https://rukminim2.flixcart.com/image/767/767/xif0q/computer/n/5/y/-original-imah697nupeg5a2x.jpeg?q=90"
+          ],
+          "selectedColor": "",
+          "quantity": 1
+        }
+      ],
+      "shippingAddress": {
+        "fullName": "admin",
+        "phone": "8943400025",
+        "email": "admin@gmail.com",
+        "house": "admin(H)",
+        "street": "admin area",
+        "landmark": "",
+        "city": "admin city",
+        "state": "admin state",
+        "pincode": "578596"
+      },
+      "billingAddress": {
+        "fullName": "admin",
+        "phone": "8943400025",
+        "email": "admin@gmail.com",
+        "house": "admin(H)",
+        "street": "admin area",
+        "landmark": "",
+        "city": "admin city",
+        "state": "admin state",
+        "pincode": "578596"
+      },
+      "paymentMethod": "COD",
+      "paymentStatus": "Pending",
+      "subtotal": 169900,
+      "deliveryCharge": 0,
+      "discount": 0,
+      "total": 169900,
+      "couponCode": "",
+      "notes": "",
+      "date": "2026-11-30T05:47:39.422Z",
+      "status": "Placed",
+      "id": "D3RRftbmiOs"
     }
   ],
-  "carts": [],
+  "carts": [
+    {
+      "userId": "maMI8YH0XSA",
+      "items": [],
+      "id": "AeyVLbalo9E"
+    }
+  ],
   "wishlists": [],
   "$schema": "./node_modules/json-server/schema.json"
 }

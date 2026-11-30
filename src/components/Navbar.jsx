@@ -82,7 +82,7 @@ function Navbar() {
                     <>
                         <Link to="/login">Login</Link>
 
-                        <Link to="/register" className="navbar-button">
+                        <Link to="/register" className="navbar-button get-started-button">
                             Get Started ↗
                         </Link>
                     </>
