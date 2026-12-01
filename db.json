@@ -1494,7 +1494,7 @@
   ],
   "users": [
     {
-      "name": "admin",
+      "name": "admin1",
       "email": "admin@gmail.com",
       "password": "Admin@123",
       "id": "maMI8YH0XSA",
@@ -1508,7 +1508,8 @@
         "city": "admin city",
         "state": "admin state",
         "pincode": "578596"
-      }
+      },
+      "phone": ""
     }
   ],
   "orders": [

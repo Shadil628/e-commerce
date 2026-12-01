@@ -58,6 +58,10 @@ function Navbar() {
                         <Link to="/orders" className="nav-link">
                             Orders
                         </Link>
+
+                        <Link to="/profile" className="nav-link">
+                            My Profile
+                        </Link>
                     </>
                 )}
 

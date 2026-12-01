@@ -21,3 +21,15 @@ export const saveUserAddress = async (userId, address) => {
 
   return response.data;
 };
+
+// Update user's complete profile
+export const updateUserProfile = async (userId, profileData) => {
+  const response = await api.patch(`/users/${userId}`, {
+    name: profileData.name,
+    email: profileData.email,
+    phone: profileData.phone,
+    address: profileData.address,
+  });
+
+  return response.data;
+};

@@ -9,6 +9,7 @@ import AuthPage from "./pages/AuthPage";
 import ProtectedRoute from "./routes/ProtectedRoute";
 import Checkout from "./pages/Checkout";
 import Orders from "./pages/Orders";
+import Profile from "./pages/Profile"
 
 import Footer from "./components/Footer";
 import ScrollToTop from "./components/ScrollToTop";
@@ -35,7 +36,7 @@ function App() {
       <Routes>
 
         <Route path="/" element={<Home />} />
-        <Route path="/products" element={<Products/>} />
+        <Route path="/products" element={<Products />} />
         <Route
           path="/products/:id"
           element={<ProductDetails />}
@@ -63,6 +64,11 @@ function App() {
           <Route
             path="/orders"
             element={<Orders />}
+          />
+
+          <Route
+            path="/profile"
+            element={<Profile />}
           />
         </Route>
 
