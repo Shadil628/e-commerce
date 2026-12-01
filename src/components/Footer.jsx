@@ -44,7 +44,7 @@ function Footer() {
 
             <div className="footer-bottom">
                 <p>© 2026 MyStore. All rights reserved.</p>
-                <p>Designed with creativity ✦</p>
+                <p>Designed with GPT</p>
             </div>
 
         </footer>
