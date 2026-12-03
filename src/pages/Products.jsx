@@ -102,48 +102,99 @@ function Products() {
                     placeholder="Search products..."
                     value={search}
                     onChange={(e) => setSearch(e.target.value)}
-                    className="category-dropdown"
+                    className="category-dropdown search-filter"
                 />
 
-                <select
+
+                <CustomDropdown
                     value={category}
-                    onChange={(e) => setCategory(e.target.value)}
-                    className="category-dropdown"
-                >
-                    <option value="All">All Categories</option>
-                    <option value="Mobiles">Mobiles</option>
-                    <option value="Laptops">Laptops</option>
-                    <option value="Accessories">Accessories</option>
-                </select>
+                    onChange={setCategory}
+                    className="category-filter"
+                    options={[
+                        { value: "All", label: "All Categories" },
+                        { value: "Mobiles", label: "Mobiles" },
+                        { value: "Laptops", label: "Laptops" },
+                        { value: "Accessories", label: "Accessories" }
+                    ]}
+                />
 
-                <select
+
+                <CustomDropdown
                     value={brand}
-                    onChange={(e) => setBrand(e.target.value)}
-                    className="category-dropdown"
-                >
-                    <option value="All">All Brands</option>
-                    <option value="Apple">Apple</option>
-                    <option value="Samsung">Samsung</option>
-                    <option value="HP">HP</option>
-                    <option value="Dell">Dell</option>
-                    <option value="ASUS">ASUS</option>
-                    <option value="Lenovo">Lenovo</option>
-                    <option value="Sony">Sony</option>
-                    <option value="JBL">JBL</option>
-                    <option value="OnePlus">OnePlus</option>
-                    <option value="Google">Google</option>
-                    <option value="Xiaomi">Xiaomi</option>
-                </select>
+                    onChange={setBrand}
+                    className="brand-filter"
+                    options={[
+                        { value: "All", label: "All Brands" },
+                        {
+                            value: "Apple",
+                            label: "Apple",
+                            logo: "https://cdn.simpleicons.org/apple/000000"
+                        },
+                        {
+                            value: "Samsung",
+                            label: "Samsung",
+                            logo: "https://cdn.simpleicons.org/samsung/1428A0"
+                        },
+                        {
+                            value: "HP",
+                            label: "HP",
+                            logo: "https://cdn.simpleicons.org/hp/0096D6"
+                        },
+                        {
+                            value: "Dell",
+                            label: "Dell",
+                            logo: "https://cdn.simpleicons.org/dell/007DB8"
+                        },
+                        {
+                            value: "ASUS",
+                            label: "ASUS",
+                            logo: "https://cdn.simpleicons.org/asus/000000"
+                        },
+                        {
+                            value: "Lenovo",
+                            label: "Lenovo",
+                            logo: "https://cdn.simpleicons.org/lenovo/E2231A"
+                        },
+                        {
+                            value: "Sony",
+                            label: "Sony",
+                            logo: "https://cdn.simpleicons.org/sony/000000"
+                        },
+                        {
+                            value: "JBL",
+                            label: "JBL",
+                            logo: "https://cdn.simpleicons.org/jbl/FF3300"
+                        },
+                        {
+                            value: "OnePlus",
+                            label: "OnePlus",
+                            logo: "https://cdn.simpleicons.org/oneplus/F5010C"
+                        },
+                        {
+                            value: "Google",
+                            label: "Google",
+                            logo: "https://cdn.simpleicons.org/google/4285F4"
+                        },
+                        {
+                            value: "Xiaomi",
+                            label: "Xiaomi",
+                            logo: "https://cdn.simpleicons.org/xiaomi/FF6900"
+                        }
+                    ]}
+                />
 
-                <select
+
+                <CustomDropdown
                     value={sort}
-                    onChange={(e) => setSort(e.target.value)}
-                    className="category-dropdown"
-                >
-                    <option value="default">Default Sorting</option>
-                    <option value="low-high">Price: Low to High</option>
-                    <option value="high-low">Price: High to Low</option>
-                </select>
+                    onChange={setSort}
+                    className="sort-filter"
+                    options={[
+                        { value: "default", label: "Default Sorting" },
+                        { value: "low-high", label: "Price: Low to High" },
+                        { value: "high-low", label: "Price: High to Low" }
+                    ]}
+                />
+
 
             </div>
 

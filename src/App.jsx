@@ -10,6 +10,7 @@ import ProtectedRoute from "./routes/ProtectedRoute";
 import Checkout from "./pages/Checkout";
 import Orders from "./pages/Orders";
 import Profile from "./pages/Profile"
+import Contact from "./pages/Contact";
 
 import Footer from "./components/Footer";
 import ScrollToTop from "./components/ScrollToTop";
@@ -22,7 +23,7 @@ function App() {
   const location = useLocation();
 
   // Hide Navbar and Footer on Login and Register pages
-  const hideLayout = ["/login", "/register"].includes(
+  const hideLayout = ["/login", "/register", "/contact"].includes(
     location.pathname
   );
 
@@ -70,6 +71,9 @@ function App() {
             path="/profile"
             element={<Profile />}
           />
+
+          <Route path="/contact"
+           element={<Contact />} />
         </Route>
 
       </Routes>

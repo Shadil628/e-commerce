@@ -2091,6 +2091,24 @@ button:active {
     border-color: #174D38;
 }
 
+/* INDIVIDUAL FILTER WIDTHS */
+
+.category-dropdown.search-filter {
+    width: 850px;
+}
+
+.category-dropdown.category-filter {
+    width: 200px;
+}
+
+.category-dropdown.brand-filter {
+    width: 200px;
+}
+
+.category-dropdown.sort-filter {
+    width: 200px;
+}
+
 /* =========================
    ORDERS PAGE
 ========================= */

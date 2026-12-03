@@ -32,13 +32,15 @@ function Footer() {
                     <Link to="/orders">My Orders</Link>
                 </div>
 
+
                 <div className="footer-contact">
                     <h3>Stay Connected</h3>
                     <p>Have questions? We'd love to hear from you.</p>
-                    <a href="mailto:support@mystore.com">
+                    <Link to="/contact">
                         Contact Us ↗
-                    </a>
+                    </Link>
                 </div>
+
 
             </div>
 
