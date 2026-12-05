@@ -3,6 +3,7 @@ import React, { useState, useEffect } from "react";
 import { useQuery } from "@tanstack/react-query";
 import { getProducts } from "../services/productService";
 import ProductCard from "../components/ProductCard";
+import CustomDropdown from "../components/CustomDropdown";
 
 function Products() {
     const [search, setSearch] = useState("");

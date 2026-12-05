@@ -17,6 +17,9 @@ function Register() {
     );
 
     const [showPassword, setShowPassword] = useState(false);
+    const [showConfirmPassword, setShowConfirmPassword] = useState(false);
+
+    const [confirmPassword, setConfirmPassword] = useState("");
     const [validationError, setValidationError] = useState("");
 
     const [form, setForm] = useState({
@@ -34,6 +37,11 @@ function Register() {
             [name]: value
         }));
 
+        setValidationError("");
+    };
+
+    const handleConfirmPasswordChange = (e) => {
+        setConfirmPassword(e.target.value);
         setValidationError("");
     };
 
@@ -63,6 +71,10 @@ function Register() {
             );
             return;
         }
+        if (form.password !== confirmPassword) {
+            setValidationError("Passwords do not match.");
+            return;
+        }
 
         try {
             const result = await dispatch(registerUser(form));
@@ -76,8 +88,10 @@ function Register() {
                     password: ""
                 });
 
-                // Reset password visibility
+                setConfirmPassword("");
+
                 setShowPassword(false);
+                setShowConfirmPassword(false);
 
                 // Clear validation error
                 setValidationError("");
@@ -253,7 +267,6 @@ function Register() {
                                 </label>
 
                                 <div className="password-field">
-
                                     <input
                                         id="register-password"
                                         type={showPassword ? "text" : "password"}
@@ -267,12 +280,43 @@ function Register() {
 
                                     <button
                                         type="button"
-                                        onClick={() => setShowPassword(value => !value)}
+                                        onClick={() => setShowPassword(prev => !prev)}
                                         className="password-toggle"
                                     >
                                         {showPassword ? "HIDE" : "SHOW"}
                                     </button>
+                                </div>
+                            </div>
 
+                            {/* CONFIRM PASSWORD */}
+                            <div className="login-input-group">
+                                <label htmlFor="register-confirm-password">
+                                    Confirm Password
+                                </label>
+
+                                <div className="login-input-wrapper">
+                                    <input
+                                        id="register-confirm-password"
+                                        type={showConfirmPassword ? "text" : "password"}
+                                        value={confirmPassword}
+                                        onChange={(e) => {
+                                            setConfirmPassword(e.target.value);
+                                            setValidationError("");
+                                        }}
+                                        placeholder="Confirm your password"
+                                        autoComplete="new-password"
+                                        required
+                                    />
+
+                                    <button
+                                        type="button"
+                                        className="password-toggle"
+                                        onClick={() =>
+                                            setShowConfirmPassword(prev => !prev)
+                                        }
+                                    >
+                                        {showConfirmPassword ? "HIDE" : "SHOW"}
+                                    </button>
                                 </div>
                             </div>
 

@@ -1,6 +1,10 @@
 
 import { createSlice, createAsyncThunk } from "@reduxjs/toolkit";
-import { getUsers, registerUser as createUser } from "../../services/userService";
+import {
+    getUsers,
+    getUserById,
+    registerUser as createUser
+} from "../../services/userService";
 
 // Register
 export const registerUser = createAsyncThunk(
@@ -22,22 +26,34 @@ export const registerUser = createAsyncThunk(
 
 // Login
 export const loginUser = createAsyncThunk(
-  "auth/login",
-  async ({ email, password }) => {
-    const users = await getUsers();
+    "auth/login",
+    async ({ email, password }, { rejectWithValue }) => {
+        try {
+            const users = await getUsers();
 
-    const user = users.find(
-      (user) =>
-        user.email === email &&
-        user.password === password
-    );
+            const user = users.find(
+                (user) =>
+                    user.email === email &&
+                    user.password === password
+            );
 
-    if (!user) {
-      throw new Error("Invalid email or password");
+            if (!user) {
+                return rejectWithValue("Invalid email or password");
+            }
+
+            // CHECK BLOCKED STATUS
+            if (user.blocked === true) {
+                return rejectWithValue(
+                    "Your account has been blocked. Please contact the administrator."
+                );
+            }
+
+            return user;
+
+        } catch (error) {
+            return rejectWithValue("Unable to connect to the server.");
+        }
     }
-
-    return user;
-  }
 );
 
 const savedUser = localStorage.getItem("user");
@@ -89,7 +105,7 @@ const authSlice = createSlice({
       })
       .addCase(loginUser.rejected, (state, action) => {
         state.loading = false;
-        state.error = action.error.message;
+        state.error = action.payload || action.error.message;
       });
   }
 });

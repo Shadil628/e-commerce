@@ -25,7 +25,8 @@
             #0b3022
         );
 
-    overflow: hidden;
+    overflow-x: hidden;
+    overflow-y: auto;
 }
 
 
@@ -37,6 +38,7 @@
     width: 100%;
     max-width: 1050px;
     min-height: 570px;
+    height: auto;
 
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -44,7 +46,7 @@
     background: #ffffff;
     border-radius: 22px;
 
-    overflow: hidden;
+    overflow: visible;
 
     box-shadow:
         0 30px 80px rgba(0, 0, 0, 0.28),

@@ -1,175 +1,998 @@
 
+/* =================================
+   PROFILE PAGE BACKGROUND
+================================= */
+
 .profile-page {
-  min-height: 80vh;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  padding: 50px 20px;
-  background: #F2F2F2;
+    min-height: 85vh;
+    padding: 45px 25px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+
+    background: linear-gradient(
+        120deg,
+        #b8f3a0,
+        #65edbb,
+        #b8f5d9
+    );
 }
 
-.profile-card {
-  width: 100%;
-  max-width: 600px;
-  padding: 35px;
-  background: #FFFFFF;
-  border-radius: 18px;
-  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+/* =================================
+   MAIN DASHBOARD
+================================= */
+
+.profile-dashboard {
+    width: 100%;
+    max-width: 1050px;
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.96);
+    border-radius: 15px;
+
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.12);
+
+    animation: dashboardEnter 0.6s ease;
 }
 
-.profile-heading {
-  text-align: center;
-  margin-bottom: 30px;
+/* =================================
+   WELCOME BANNER
+================================= */
+
+.profile-welcome {
+    padding: 17px 20px;
+    border-radius: 8px;
+    background: linear-gradient(
+        100deg,
+        #43dba5,
+        #6ee7a9,
+        #d2f5d2
+    );
+
+    margin-bottom: 25px;
+}
+
+.profile-welcome h2 {
+    color: white;
+    font-size: 20px;
+    font-weight: 700;
+    margin: 0 0 5px;
+}
+
+.profile-welcome p {
+    color: #ffffff;
+    font-size: 12px;
+    margin: 0;
+}
+
+/* =================================
+   USER HEADER
+================================= */
+
+.profile-user-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 5px 15px 25px;
+    gap: 15px;
+}
+
+.profile-user-info {
+    display: flex;
+    align-items: center;
+    gap: 15px;
 }
 
 .profile-avatar {
-  width: 75px;
-  height: 75px;
-  margin: 0 auto 15px;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  border-radius: 50%;
-  background: #174D38;
-  color: #FFFFFF;
-  font-size: 30px;
-  font-weight: 700;
+    width: 62px;
+    height: 62px;
+    flex-shrink: 0;
+    border-radius: 50%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: linear-gradient(
+        135deg,
+        #b9efd0,
+        #4bc99b
+    );
+
+    color: #174d38;
+    font-size: 25px;
+    font-weight: 700;
+
+    border: 3px solid white;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
 }
 
-.profile-heading h2 {
-  color: #174D38;
-  font-size: 26px;
-  margin-bottom: 8px;
+.profile-user-details h3 {
+    margin: 0 0 5px;
+    color: #252525;
+    font-size: 17px;
+    font-weight: 700;
 }
 
-.profile-heading p {
-  color: #777777;
-  font-size: 14px;
+.profile-user-details p {
+    margin: 0;
+    color: #888;
+    font-size: 12px;
 }
+
+/* Edit Button */
+
+.profile-edit-btn {
+    padding: 9px 24px;
+    border: none;
+    border-radius: 6px;
+
+    background: #3989ec;
+    color: white;
+
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+
+    transition: 0.3s ease;
+}
+
+.profile-edit-btn:hover {
+    background: #206ac7;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(57, 137, 236, 0.25);
+}
+
+/* =================================
+   FORM
+================================= */
 
 .profile-form {
-  display: flex;
-  flex-direction: column;
-  gap: 20px;
+    padding: 0 15px 15px;
 }
 
+.profile-main-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    margin-bottom: 22px;
+}
+
+/* =================================
+   INPUT FIELDS
+================================= */
+
 .profile-field {
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
 }
 
 .profile-field label {
-  color: #174D38;
-  font-size: 14px;
-  font-weight: 700;
+    font-size: 12px;
+    font-weight: 700;
+    color: #333;
 }
 
 .profile-field input,
+.profile-field textarea,
+.profile-contact-card input {
+    width: 100%;
+    padding: 12px 13px;
+
+    border: 1px solid #d8dedb;
+    border-radius: 5px;
+
+    background: #fff;
+    color: #333;
+
+    font-size: 12px;
+    font-family: inherit;
+
+    outline: none;
+    transition: 0.3s ease;
+}
+
+.profile-field input {
+    height: 43px;
+}
+
 .profile-field textarea {
-  width: 100%;
-  padding: 13px 15px;
-  border: 1px solid #D5D5D5;
-  border-radius: 9px;
-  outline: none;
-  font-family: inherit;
-  font-size: 14px;
-  color: #333333;
-  background: #FFFFFF;
-  transition: 0.3s ease;
-}
-
-.profile-field input:focus,
-.profile-field textarea:focus {
-  border-color: #174D38;
-  box-shadow: 0 0 0 3px rgba(23, 77, 56, 0.1);
-}
-
-.profile-field textarea {
-  resize: vertical;
-}
-
-.profile-save-btn {
-  width: 100%;
-  padding: 14px;
-  border: none;
-  border-radius: 30px;
-  background: #174D38;
-  color: #FFFFFF;
-  font-size: 15px;
-  font-weight: 700;
-  cursor: pointer;
-  transition: 0.3s ease;
-}
-
-.profile-save-btn:hover {
-  background: #103B2A;
-  transform: translateY(-2px);
-}
-
-.profile-save-btn:disabled {
-  opacity: 0.6;
-  cursor: not-allowed;
-  transform: none;
-}
-
-.profile-success {
-  color: #168044;
-  font-size: 14px;
-  text-align: center;
-}
-
-.profile-error {
-  color: #D62828;
-  font-size: 14px;
-  text-align: center;
-}
-
-.profile-loading {
-  text-align: center;
-  padding: 50px;
-}
-
-@media (max-width: 600px) {
-  .profile-card {
-    padding: 25px 18px;
-  }
+    resize: vertical;
+    min-height: 75px;
+    line-height: 1.5;
 }
 
 .profile-field input:read-only,
-.profile-field textarea:read-only {
-  background: #F2F2F2;
-  color: #555;
-  cursor: default;
+.profile-field textarea:read-only,
+.profile-contact-card input:read-only {
+    background: #fafcfb;
+    cursor: default;
 }
+
+.profile-field input:not(:read-only),
+.profile-field textarea:not(:read-only),
+.profile-contact-card input:not(:read-only) {
+    border-color: #48c99a;
+    background: #fff;
+}
+
+.profile-field input:focus,
+.profile-field textarea:focus,
+.profile-contact-card input:focus {
+    border-color: #36bd8a;
+    box-shadow: 0 0 0 3px rgba(54, 189, 138, 0.10);
+}
+
+/* =================================
+   CONTACT CARDS
+================================= */
+
+.profile-contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+}
+
+.profile-contact-card {
+    padding: 17px;
+    border: 1px solid #c9dcd4;
+    border-radius: 7px;
+    background: linear-gradient(
+        135deg,
+        #f7fffb,
+        #eaf8f1
+    );
+
+    transition: 0.3s ease;
+}
+
+.profile-contact-card:hover {
+    border-color: #73cba6;
+    box-shadow: 0 4px 12px rgba(50, 130, 95, 0.08);
+}
+
+.contact-card-heading {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 15px;
+}
+
+.contact-icon {
+    width: 34px;
+    height: 34px;
+    flex-shrink: 0;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    border-radius: 50%;
+    background: #d9f3e6;
+    color: #279c71;
+    font-size: 14px;
+}
+
+.contact-card-heading h4 {
+    margin: 0 0 4px;
+    color: #333;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.contact-card-heading p {
+    margin: 0;
+    color: #999;
+    font-size: 10px;
+}
+
+.profile-contact-card input {
+    background: white;
+    height: 40px;
+}
+
+/* =================================
+   SAVE / CANCEL BUTTONS
+================================= */
 
 .profile-actions {
-  display: flex;
-  gap: 12px;
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+    margin-top: 22px;
 }
 
-.profile-actions button {
-  flex: 1;
+.profile-save-btn,
+.profile-cancel-btn {
+    min-width: 130px;
+    padding: 12px 20px;
+    border-radius: 6px;
+
+    font-size: 13px;
+    font-weight: 600;
+
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.profile-save-btn {
+    background: #35b985;
+    color: white;
+    border: 1px solid #35b985;
+}
+
+.profile-save-btn:hover {
+    background: #239d6c;
+    transform: translateY(-2px);
 }
 
 .profile-cancel-btn {
-  padding: 14px;
-  border: 1px solid #174D38;
-  border-radius: 30px;
-  background: #FFFFFF;
-  color: #174D38;
-  font-size: 15px;
-  font-weight: 700;
-  cursor: pointer;
-  transition: 0.3s ease;
+    background: white;
+    color: #555;
+    border: 1px solid #ddd;
 }
 
 .profile-cancel-btn:hover {
-  background: #174D38;
-  color: #FFFFFF;
+    background: #f1f1f1;
 }
 
+.profile-save-btn:disabled,
 .profile-cancel-btn:disabled {
-  opacity: 0.6;
-  cursor: not-allowed;
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* =================================
+   SUCCESS / ERROR
+================================= */
+
+.profile-success,
+.profile-error {
+    padding: 11px 14px;
+    border-radius: 5px;
+    font-size: 12px;
+    margin-top: 18px;
+}
+
+.profile-success {
+    background: #e6f8ee;
+    color: #218653;
+}
+
+.profile-error {
+    background: #fff0f0;
+    color: #c62828;
+}
+
+/* =================================
+   LOADING
+================================= */
+
+.profile-loading {
+    min-height: 60vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #174d38;
+}
+
+/* =================================
+   ANIMATION
+================================= */
+
+@keyframes dashboardEnter {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* =================================
+   TABLET
+================================= */
+
+@media (max-width: 700px) {
+
+    .profile-page {
+        padding: 30px 15px;
+    }
+
+    .profile-dashboard {
+        padding: 15px;
+    }
+
+    .profile-main-grid,
+    .profile-contact-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* =================================
+   MOBILE
+================================= */
+
+@media (max-width: 450px) {
+
+    .profile-page {
+        padding: 20px 10px;
+    }
+
+    .profile-dashboard {
+        padding: 12px;
+        border-radius: 10px;
+    }
+
+    .profile-welcome {
+        padding: 15px;
+    }
+
+    .profile-welcome h2 {
+        font-size: 17px;
+    }
+
+    .profile-user-header {
+        padding: 5px 5px 20px;
+        align-items: flex-start;
+    }
+
+    .profile-avatar {
+        width: 48px;
+        height: 48px;
+        font-size: 20px;
+    }
+
+    .profile-user-details h3 {
+        font-size: 14px;
+    }
+
+    .profile-edit-btn {
+        padding: 8px 13px;
+        font-size: 11px;
+    }
+
+    .profile-form {
+        padding: 0 5px 10px;
+    }
+
+    .profile-actions {
+        flex-direction: column;
+    }
+
+    .profile-save-btn,
+    .profile-cancel-btn {
+        width: 100%;
+    }
+}
+
+/* =================================
+   MYSTORE BRAND THEME OVERRIDES
+================================= */
+
+/* Main background */
+
+.profile-page {
+    background: #F2F2F2;
+}
+
+/* Dashboard */
+
+.profile-dashboard {
+    background: #FFFFFF;
+    border: 1px solid #CBCBCB;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.07);
+}
+
+/* Welcome banner */
+
+.profile-welcome {
+    background: linear-gradient(
+        100deg,
+        #174D38,
+        #23694D,
+        #438568
+    );
+    padding: 22px 25px;
+}
+
+.profile-welcome h2 {
+    font-size: 25px;
+    color: #FFFFFF;
+}
+
+.profile-welcome p {
+    font-size: 15px;
+    color: #F2F2F2;
+}
+
+/* User details */
+
+.profile-avatar {
+    background: #F2F2F2;
+    color: #174D38;
+    border: 3px solid #CBCBCB;
+    width: 70px;
+    height: 70px;
+    font-size: 30px;
+}
+
+.profile-user-details h3 {
+    font-size: 21px;
+    color: #174D38;
+}
+
+.profile-user-details p {
+    font-size: 14px;
+    color: #666666;
+}
+
+/* Edit button */
+
+.profile-edit-btn {
+    background: #174D38;
+    font-size: 15px;
+    padding: 11px 25px;
+}
+
+.profile-edit-btn:hover {
+    background: #4D1717;
+}
+
+/* Form labels */
+
+.profile-field label {
+    font-size: 16px;
+    font-weight: 700;
+    color: #174D38;
+}
+
+/* Form inputs */
+
+.profile-field input,
+.profile-field textarea,
+.profile-contact-card input {
+    font-size: 15px;
+    padding: 14px 16px;
+    border: 1px solid #CBCBCB;
+    color: #222222;
+}
+
+.profile-field input {
+    height: 49px;
+}
+
+.profile-field textarea {
+    min-height: 90px;
+    line-height: 1.6;
+}
+
+.profile-field input:focus,
+.profile-field textarea:focus,
+.profile-contact-card input:focus {
+    border-color: #174D38;
+    box-shadow: 0 0 0 3px rgba(23, 77, 56, 0.12);
+}
+
+/* Contact cards */
+
+.profile-contact-card {
+    background: #F2F2F2;
+    border: 1px solid #CBCBCB;
+    padding: 22px;
+}
+
+.profile-contact-card:hover {
+    border-color: #174D38;
+    box-shadow: 0 5px 15px rgba(23, 77, 56, 0.08);
+}
+
+.contact-icon {
+    background: #174D38;
+    color: #FFFFFF;
+    width: 42px;
+    height: 42px;
+    font-size: 17px;
+}
+
+.contact-card-heading h4 {
+    font-size: 16px;
+    color: #174D38;
+}
+
+.contact-card-heading p {
+    font-size: 13px;
+    color: #666666;
+}
+
+.profile-contact-card input {
+    height: 47px;
+    background: #FFFFFF;
+}
+
+/* Save button */
+
+.profile-save-btn {
+    background: #174D38;
+    border-color: #174D38;
+    font-size: 15px;
+    padding: 14px 25px;
+}
+
+.profile-save-btn:hover {
+    background: #4D1717;
+    border-color: #4D1717;
+}
+
+/* Cancel button */
+
+.profile-cancel-btn {
+    font-size: 15px;
+    border-color: #CBCBCB;
+    padding: 14px 25px;
+}
+
+.profile-cancel-btn:hover {
+    background: #4D1717;
+    color: #FFFFFF;
+    border-color: #4D1717;
+}
+
+/* Messages */
+
+.profile-success,
+.profile-error {
+    font-size: 14px;
+    padding: 14px 16px;
+}
+
+/* Responsive font adjustments */
+
+@media (max-width: 450px) {
+    .profile-welcome h2 {
+        font-size: 20px;
+    }
+
+    .profile-user-details h3 {
+        font-size: 17px;
+    }
+
+    .profile-field label {
+        font-size: 15px;
+    }
+
+    .profile-field input,
+    .profile-field textarea,
+    .profile-contact-card input {
+        font-size: 14px;
+    }
+
+    .profile-contact-card {
+        padding: 17px;
+    }
+}
+/* ==============================
+   PROFILE SECTION
+============================== */
+
+.profile-section-title {
+    color: #174d38;
+    font-size: 23px;
+    margin-bottom: 22px;
+}
+
+.profile-main-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 22px;
+}
+
+.profile-field select {
+    width: 100%;
+    padding: 14px 16px;
+    border: 1px solid #d6d6d6;
+    border-radius: 8px;
+    background: #fff;
+    color: #333;
+    font-size: 16px;
+    outline: none;
+}
+
+.profile-field select:focus,
+.profile-field input:focus {
+    border-color: #174d38;
+}
+
+/* ==============================
+   SAVED ADDRESSES
+============================== */
+
+.saved-addresses-section {
+    margin-top: 45px;
+    padding-top: 30px;
+    border-top: 1px solid #e5e5e5;
+}
+
+.saved-addresses-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    margin-bottom: 25px;
+}
+
+.saved-addresses-heading h3 {
+    color: #174d38;
+    font-size: 25px;
+    margin: 0 0 8px;
+}
+
+.saved-addresses-heading p {
+    color: #777;
+    font-size: 15px;
+    margin: 0;
+}
+
+.add-address-btn {
+    background: #174d38;
+    color: white;
+    border: none;
+    padding: 14px 22px;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.add-address-btn:hover {
+    background: #103b2a;
+    transform: translateY(-2px);
+}
+
+/* Address Form */
+
+.address-form {
+    background: #f7f8f7;
+    border: 1px solid #e1e7e3;
+    padding: 28px;
+    border-radius: 12px;
+    margin-bottom: 30px;
+}
+
+.address-form h4 {
+    color: #174d38;
+    font-size: 21px;
+    margin: 0 0 25px;
+}
+
+.address-form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.address-form .profile-field label {
+    display: block;
+    color: #333;
+    font-size: 15px;
+    font-weight: 600;
+    margin-bottom: 9px;
+}
+
+.address-form .profile-field input,
+.address-form .profile-field select {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 14px 15px;
+    border: 1px solid #d6d6d6;
+    border-radius: 8px;
+    background: white;
+    font-size: 15px;
+}
+
+.address-form-actions {
+    display: flex;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+/* Address Cards */
+
+.saved-addresses-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.saved-address-card {
+    background: #fff;
+    border: 1px solid #e2e5e3;
+    border-radius: 12px;
+    padding: 24px;
+    transition: 0.3s;
+}
+
+.saved-address-card:hover {
+    border-color: #174d38;
+    box-shadow: 0 7px 22px rgba(23, 77, 56, 0.08);
+    transform: translateY(-3px);
+}
+
+.saved-address-card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 18px;
+}
+
+.address-type {
+    background: #eaf2ed;
+    color: #174d38;
+    padding: 7px 13px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.default-address-badge {
+    background: #174d38;
+    color: white;
+    padding: 7px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.saved-address-card h4 {
+    color: #222;
+    font-size: 19px;
+    margin: 0 0 7px;
+}
+
+.address-phone {
+    color: #555;
+    font-size: 15px;
+    margin: 0 0 16px;
+}
+
+.address-details {
+    color: #666;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+.address-details p {
+    margin: 0;
+}
+
+.address-email {
+    color: #777;
+    font-size: 14px;
+    margin-top: 12px;
+    overflow-wrap: anywhere;
+}
+
+/* Address Buttons */
+
+.address-card-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 9px;
+    margin-top: 22px;
+    padding-top: 17px;
+    border-top: 1px solid #eee;
+}
+
+.address-card-actions button {
+    border: 1px solid #174d38;
+    background: white;
+    color: #174d38;
+    padding: 9px 14px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+.address-card-actions button:hover {
+    background: #174d38;
+    color: white;
+}
+
+.address-card-actions .delete-address-btn {
+    border-color: #4d1717;
+    color: #4d1717;
+}
+
+.address-card-actions .delete-address-btn:hover {
+    background: #4d1717;
+    color: white;
+}
+
+.address-card-actions .make-default-btn {
+    background: #174d38;
+    color: white;
+}
+
+.address-card-actions .make-default-btn:hover {
+    background: #103b2a;
+}
+
+.address-card-actions button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+/* Empty Address */
+
+.no-addresses {
+    text-align: center;
+    background: #f7f8f7;
+    border: 1px dashed #c9d5cd;
+    padding: 45px 20px;
+    border-radius: 12px;
+}
+
+.no-addresses span {
+    color: #174d38;
+    font-size: 38px;
+}
+
+.no-addresses h4 {
+    color: #333;
+    font-size: 19px;
+    margin: 12px 0 8px;
+}
+
+.no-addresses p {
+    color: #777;
+    font-size: 15px;
+    margin: 0;
+}
+
+/* ==============================
+   RESPONSIVE
+============================== */
+
+@media (max-width: 768px) {
+    .saved-addresses-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .address-form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .saved-addresses-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .address-form {
+        padding: 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    .address-form-actions {
+        flex-direction: column;
+    }
+
+    .address-form-actions button {
+        width: 100%;
+    }
+
+    .address-card-actions button {
+        flex: 1;
+    }
+
+    .saved-addresses-heading h3 {
+        font-size: 21px;
+    }
 }

@@ -7,8 +7,8 @@
       "price": 55000,
       "category": "Mobiles",
       "description": "Apple iPhone 15 with 128GB storage.",
-      "stock": 20,
-      "image": "https://rukminim2.flixcart.com/image/312/312/xif0q/mobile/s/p/z/-original-imahqvadjn9nthhu.jpeg?q=70",
+      "stock": 10,
+      "image": "https://www.mycomputeraruba.co/image/catalog/Apple/IPHONE15128BLK.png",
       "colors": [
         {
           "name": "Black",
@@ -65,7 +65,9 @@
         "https://rukminim2.flixcart.com/image/1536/1536/xif0q/mobile/p/a/1/-original-imahqvadurxvzffz.jpeg?q=90",
         "https://rukminim2.flixcart.com/image/1536/1536/xif0q/mobile/b/x/x/-original-imahqvadhpwxhyg2.jpeg?q=90",
         "https://rukminim2.flixcart.com/image/1536/1536/xif0q/mobile/i/2/q/-original-imahqvadhgy7apmx.jpeg?q=90"
-      ]
+      ],
+      "discount": 0,
+      "discountedPrice": 55000
     },
     {
       "id": "2",
@@ -130,7 +132,7 @@
       "id": "3",
       "title": "Lenovo LOQ 15IRX10",
       "brand": "Lenovo",
-      "price": "1,10,000",
+      "price": 105000,
       "category": "Laptops",
       "description": "Gaming Laptop",
       "stock": 5,
@@ -173,7 +175,9 @@
         "https://p4-ofp.static.pub//fes/cms/2025/08/07/pkhd2pnwvluoh7eohrhc5i9zlhbucz221631.jpg?width=584&height=584",
         "https://p4-ofp.static.pub//fes/cms/2025/08/07/42i290pphcr4xxf638pxutkjji39n2333320.jpg?width=584&height=584",
         "https://p1-ofp.static.pub//fes/cms/2025/08/07/h4554hm29c7l9tn7o63yhpxtq4ltm6787941.jpg?width=584&height=584"
-      ]
+      ],
+      "discount": 0,
+      "discountedPrice": 105000
     },
     {
       "id": "4",
@@ -1494,35 +1498,32 @@
   ],
   "users": [
     {
-      "name": "admin1",
+      "name": "admin",
       "email": "admin@gmail.com",
       "password": "Admin@123",
-      "id": "maMI8YH0XSA",
-      "address": {
-        "fullName": "admin1",
-        "phone": "7985461111",
-        "email": "admin@gmail.com",
-        "house": "dsfvaedv",
-        "street": "kakkanchery",
-        "landmark": "",
-        "city": "kozhikode",
-        "state": "kerala",
-        "pincode": "676553"
-      },
-      "phone": "1234567890"
-    },
-    {
-      "name": "admin new 1",
-      "email": "adminnew@gmail.com",
-      "password": "Admin123",
-      "id": "aeyukaqhoeE",
-      "phone": "",
-      "address": ""
+      "addresses": [
+        {
+          "fullName": "admin",
+          "phone": "8943400025",
+          "email": "admin@gmail.com",
+          "house": "dsfvaedv",
+          "street": "SFV",
+          "landmark": "",
+          "city": "ADV",
+          "state": "ADFV",
+          "pincode": "676665",
+          "id": "1796452202298",
+          "type": "Home",
+          "isDefault": true
+        }
+      ],
+      "id": "CZYJVZvpoEs",
+      "blocked": false
     }
   ],
   "orders": [
     {
-      "userId": "maMI8YH0XSA",
+      "userId": null,
       "items": [
         {
           "id": "24",
@@ -1620,7 +1621,7 @@
       "id": "D3RRftbmiOs"
     },
     {
-      "userId": "maMI8YH0XSA",
+      "userId": null,
       "items": [
         {
           "id": "1",
@@ -1725,15 +1726,209 @@
       "date": "2026-12-02T15:54:17.188Z",
       "status": "Placed",
       "id": "yWreUV_eqwg"
+    },
+    {
+      "userId": "CZYJVZvpoEs",
+      "items": [
+        {
+          "id": "1",
+          "title": "iPhone 15",
+          "brand": "Apple",
+          "price": 55000,
+          "category": "Mobiles",
+          "description": "Apple iPhone 15 with 128GB storage.",
+          "stock": 10,
+          "image": "https://www.mycomputeraruba.co/image/catalog/Apple/IPHONE15128BLK.png",
+          "colors": [
+            {
+              "name": "Black",
+              "hex": "#252525"
+            },
+            {
+              "name": "Blue",
+              "hex": "#A7C7E7"
+            },
+            {
+              "name": "Pink",
+              "hex": "#F4C7D5"
+            },
+            {
+              "name": "Green",
+              "hex": "#D0E5D2"
+            },
+            {
+              "name": "Yellow",
+              "hex": "#F5E6A8"
+            }
+          ],
+          "storageOptions": [
+            {
+              "value": "128GB",
+              "price": 55000,
+              "stock": 20
+            },
+            {
+              "value": "256GB",
+              "price": null,
+              "stock": null
+            },
+            {
+              "value": "512GB",
+              "price": null,
+              "stock": null
+            }
+          ],
+          "specifications": {
+            "Display": "6.1-inch Super Retina XDR OLED",
+            "Resolution": "2556 x 1179",
+            "Processor": "A16 Bionic",
+            "Rear Camera": "48MP Main + 12MP Ultra Wide",
+            "Front Camera": "12MP TrueDepth",
+            "Connectivity": "5G, Wi-Fi 6, Bluetooth 5.3",
+            "Operating System": "iOS",
+            "Water Resistance": "IP68"
+          },
+          "images": [
+            "https://www.mycomputeraruba.co/image/catalog/Apple/IPHONE15128BLK.png",
+            "https://imgs.search.brave.com/p5CxNHfSFy3oVjL5fyg9sjASN9qcoMQcjtMk1DsGvrM/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tZWRp/YS1pay5jcm9tYS5j/b20vQ3JvbWElMjBB/c3NldHMvQ29tbXVu/aWNhdGlvbi9Nb2Jp/bGVzL0ltYWdlcy8z/MDA2ODRfMl9tanZ4/Y28ucG5n",
+            "https://imgs.search.brave.com/3HilbUYTR33ALL7rrFQFWSHTlaseBb6UYJEqNqETf_U/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9nb2dp/em1vLmluL3dwLWNv/bnRlbnQvdXBsb2Fk/cy8yMDI0LzEwL2lQ/aG9uZS0xNS1HcmVl/bjItNjAweDUyNS5w/bmc",
+            "https://rukminim2.flixcart.com/image/1536/1536/xif0q/mobile/p/a/1/-original-imahqvadurxvzffz.jpeg?q=90",
+            "https://rukminim2.flixcart.com/image/1536/1536/xif0q/mobile/b/x/x/-original-imahqvadhpwxhyg2.jpeg?q=90",
+            "https://rukminim2.flixcart.com/image/1536/1536/xif0q/mobile/i/2/q/-original-imahqvadhgy7apmx.jpeg?q=90"
+          ],
+          "discount": 0,
+          "discountedPrice": 55000,
+          "selectedColor": "",
+          "quantity": 1
+        }
+      ],
+      "shippingAddress": {
+        "fullName": "admin",
+        "phone": "8943400025",
+        "email": "admin@gmail.com",
+        "house": "dsfvaedv",
+        "street": "SFV",
+        "landmark": "",
+        "city": "ADV",
+        "state": "ADFV",
+        "pincode": "676665"
+      },
+      "billingAddress": {
+        "fullName": "admin",
+        "phone": "8943400025",
+        "email": "admin@gmail.com",
+        "house": "dsfvaedv",
+        "street": "SFV",
+        "landmark": "",
+        "city": "ADV",
+        "state": "ADFV",
+        "pincode": "676665"
+      },
+      "paymentMethod": "COD",
+      "paymentStatus": "Pending",
+      "subtotal": 55000,
+      "deliveryCharge": 0,
+      "discount": 0,
+      "total": 55000,
+      "couponCode": "",
+      "notes": "",
+      "date": "2026-12-05T06:30:02.277Z",
+      "status": "Placed",
+      "id": "lCST-9cdE7s"
     }
   ],
   "carts": [
     {
-      "userId": "maMI8YH0XSA",
+      "userId": null,
       "items": [],
       "id": "AeyVLbalo9E"
+    },
+    {
+      "userId": "CZYJVZvpoEs",
+      "items": [
+        {
+          "id": "1",
+          "title": "iPhone 15",
+          "brand": "Apple",
+          "price": 55000,
+          "category": "Mobiles",
+          "description": "Apple iPhone 15 with 128GB storage.",
+          "stock": 10,
+          "image": "https://www.mycomputeraruba.co/image/catalog/Apple/IPHONE15128BLK.png",
+          "colors": [
+            {
+              "name": "Black",
+              "hex": "#252525"
+            },
+            {
+              "name": "Blue",
+              "hex": "#A7C7E7"
+            },
+            {
+              "name": "Pink",
+              "hex": "#F4C7D5"
+            },
+            {
+              "name": "Green",
+              "hex": "#D0E5D2"
+            },
+            {
+              "name": "Yellow",
+              "hex": "#F5E6A8"
+            }
+          ],
+          "storageOptions": [
+            {
+              "value": "128GB",
+              "price": 55000,
+              "stock": 20
+            },
+            {
+              "value": "256GB",
+              "price": null,
+              "stock": null
+            },
+            {
+              "value": "512GB",
+              "price": null,
+              "stock": null
+            }
+          ],
+          "specifications": {
+            "Display": "6.1-inch Super Retina XDR OLED",
+            "Resolution": "2556 x 1179",
+            "Processor": "A16 Bionic",
+            "Rear Camera": "48MP Main + 12MP Ultra Wide",
+            "Front Camera": "12MP TrueDepth",
+            "Connectivity": "5G, Wi-Fi 6, Bluetooth 5.3",
+            "Operating System": "iOS",
+            "Water Resistance": "IP68"
+          },
+          "images": [
+            "https://www.mycomputeraruba.co/image/catalog/Apple/IPHONE15128BLK.png",
+            "https://imgs.search.brave.com/p5CxNHfSFy3oVjL5fyg9sjASN9qcoMQcjtMk1DsGvrM/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tZWRp/YS1pay5jcm9tYS5j/b20vQ3JvbWElMjBB/c3NldHMvQ29tbXVu/aWNhdGlvbi9Nb2Jp/bGVzL0ltYWdlcy8z/MDA2ODRfMl9tanZ4/Y28ucG5n",
+            "https://imgs.search.brave.com/3HilbUYTR33ALL7rrFQFWSHTlaseBb6UYJEqNqETf_U/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9nb2dp/em1vLmluL3dwLWNv/bnRlbnQvdXBsb2Fk/cy8yMDI0LzEwL2lQ/aG9uZS0xNS1HcmVl/bjItNjAweDUyNS5w/bmc",
+            "https://rukminim2.flixcart.com/image/1536/1536/xif0q/mobile/p/a/1/-original-imahqvadurxvzffz.jpeg?q=90",
+            "https://rukminim2.flixcart.com/image/1536/1536/xif0q/mobile/b/x/x/-original-imahqvadhpwxhyg2.jpeg?q=90",
+            "https://rukminim2.flixcart.com/image/1536/1536/xif0q/mobile/i/2/q/-original-imahqvadhgy7apmx.jpeg?q=90"
+          ],
+          "discount": 0,
+          "discountedPrice": 55000,
+          "selectedColor": "",
+          "quantity": 1
+        }
+      ],
+      "id": "8vYosTwtJZ0"
     }
   ],
   "wishlists": [],
+  "admins": [
+    {
+      "id": "1",
+      "email": "admin@mystore.com",
+      "password": "admin123",
+      "role": "admin"
+    }
+  ],
   "$schema": "./node_modules/json-server/schema.json"
 }

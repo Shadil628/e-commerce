@@ -14,6 +14,8 @@ function AuthPage() {
     const dispatch = useDispatch();
     const navigate = useNavigate();
     const location = useLocation();
+    const [confirmPassword, setConfirmPassword] = useState("");
+    const [showConfirmPassword, setShowConfirmPassword] = useState(false);
 
     const isRegister = location.pathname === "/register";
 
@@ -85,6 +87,11 @@ function AuthPage() {
             return;
         }
 
+        if (registerForm.password !== confirmPassword) {
+            setValidationError("Passwords do not match.");
+            return;
+        }
+
         const result = await dispatch(registerUser(registerForm));
 
         if (registerUser.fulfilled.match(result)) {
@@ -94,6 +101,8 @@ function AuthPage() {
             });
 
             setValidationError("");
+            setConfirmPassword("");
+            setShowConfirmPassword(false);
 
             navigate("/login", {
                 state: {
@@ -274,6 +283,38 @@ function AuthPage() {
                                         }
                                     >
                                         {showRegisterPassword ? "HIDE" : "SHOW"}
+                                    </button>
+                                </div>
+                            </div>
+
+                            {/* CONFIRM PASSWORD */}
+                            <div className="auth-input-group">
+                                <label>Confirm Password</label>
+
+                                <div className="auth-password-field">
+                                    <input
+                                        type={
+                                            showConfirmPassword
+                                                ? "text"
+                                                : "password"
+                                        }
+                                        value={confirmPassword}
+                                        onChange={(e) => {
+                                            setConfirmPassword(e.target.value);
+                                            setValidationError("");
+                                        }}
+                                        placeholder="Confirm your password"
+                                        autoComplete="new-password"
+                                        required
+                                    />
+
+                                    <button
+                                        type="button"
+                                        onClick={() =>
+                                            setShowConfirmPassword(!showConfirmPassword)
+                                        }
+                                    >
+                                        {showConfirmPassword ? "HIDE" : "SHOW"}
                                     </button>
                                 </div>
                             </div>

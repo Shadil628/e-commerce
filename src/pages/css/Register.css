@@ -279,3 +279,95 @@
 .password-field .password-toggle:active {
     transform: scale(0.94);
 }
+/* FIX: Show all registration fields */
+
+.register-card {
+    height: auto !important;
+    min-height: 620px;
+    overflow: visible !important;
+}
+
+.register-form-section {
+    height: auto !important;
+    min-height: 100%;
+    overflow: visible !important;
+}
+
+.register-form-section .login-form-container {
+    height: auto !important;
+    max-height: none !important;
+    overflow: visible !important;
+}
+
+.register-form-section form {
+    height: auto !important;
+    max-height: none !important;
+    overflow: visible !important;
+}
+
+.register-form-section .login-input-group {
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    height: auto !important;
+    overflow: visible !important;
+}
+
+.register-form-section .password-field {
+    display: flex !important;
+    width: 100%;
+    min-height: 53px;
+    visibility: visible !important;
+}
+/* REGISTER FORM HEIGHT FIX */
+
+.register-card {
+    height: auto !important;
+    min-height: 620px;
+    overflow: visible !important;
+}
+
+.register-form-section {
+    min-height: 620px;
+    height: auto !important;
+    align-items: center;
+    padding-top: 40px;
+    padding-bottom: 40px;
+    overflow: visible;
+}
+
+.register-form-section .login-form-container {
+    width: 100%;
+    height: auto !important;
+    max-height: none !important;
+    overflow: visible !important;
+}
+
+.register-form-section form {
+    height: auto !important;
+    max-height: none !important;
+    overflow: visible !important;
+}
+
+.register-form-section .password-field {
+    display: flex !important;
+    width: 100%;
+    min-height: 53px;
+    visibility: visible !important;
+}
+/* TEMPORARY DEBUG — force confirm password to display */
+.register-form-section .login-input-group:has(#register-confirm-password) {
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    height: auto !important;
+    max-height: none !important;
+    overflow: visible !important;
+    position: relative !important;
+}
+
+#register-confirm-password {
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+}
